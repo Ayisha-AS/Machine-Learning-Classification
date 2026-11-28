@@ -1,0 +1,2606 @@
+learner_id,program,study_mode,employment_status,weekly_hours_available
+LRN-0001,AI,Self-paced,Job-seeking,13
+LRN-0002,AI,Weekend,Student,22
+LRN-0003,AI,Weekend,Student,9
+LRN-0004,Cloud,Self-paced,Job-seeking,22
+LRN-0005,Cloud,Weekday,Student,8
+LRN-0006,Web Dev,Self-paced,Employed,16
+LRN-0007,Cloud,Self-paced,Student,9
+LRN-0008,Data Science,Self-paced,Job-seeking,11
+LRN-0009,AI,Weekday,Job-seeking,13
+LRN-0010,Cloud,Weekend,,29
+LRN-0011,Web Dev,Self-paced,Employed,29
+LRN-0012,Data Science,Weekend,Student,19
+LRN-0013,Data Science,Weekend,Student,23
+LRN-0014,Cloud,Self-paced,Job-seeking,8
+LRN-0015,Data Science,Self-paced,Student,30
+LRN-0016,Web Dev,Weekday,Student,24
+LRN-0017,Web Dev,Weekend,Student,18
+LRN-0018,Web Dev,Weekend,Student,27
+LRN-0019,AI,Weekday,Job-seeking,3
+LRN-0020,AI,Weekend,Employed,14
+LRN-0021,Data Science,Weekday,Job-seeking,5
+LRN-0022,Cloud,Weekday,Employed,29
+LRN-0023,Cloud,Weekend,Job-seeking,29
+LRN-0024,AI,Weekday,Job-seeking,17
+LRN-0025,Cloud,Weekday,Job-seeking,24
+LRN-0026,Web Dev,Weekend,Student,4
+LRN-0027,Data Science,Self-paced,Student,11
+LRN-0028,Data Science,Weekend,Job-seeking,4
+LRN-0029,AI,Self-paced,Employed,13
+LRN-0030,Cloud,Self-paced,Employed,20
+LRN-0031,Web Dev,Self-paced,Job-seeking,25
+LRN-0032,Web Dev,Weekday,Student,13
+LRN-0033,Data Science,Weekend,Student,26
+LRN-0034,AI,Weekend,Employed,17
+LRN-0035,AI,Weekend,Student,7
+LRN-0036,Data Science,Weekday,Job-seeking,20
+LRN-0037,Cloud,Weekday,Employed,6
+LRN-0038,AI,Self-paced,Job-seeking,21
+LRN-0039,Cloud,Weekday,Employed,28
+LRN-0040,Data Science,Self-paced,Job-seeking,11
+LRN-0041,AI,Self-paced,Job-seeking,14
+LRN-0042,Web Dev,Self-paced,Job-seeking,23
+LRN-0043,Cloud,Weekend,Employed,23
+LRN-0044,Cloud,Weekend,Student,29
+LRN-0045,Web Dev,Self-paced,Job-seeking,14
+LRN-0046,Cloud,Weekend,Student,3
+LRN-0047,AI,Weekday,Job-seeking,10
+LRN-0048,Web Dev,Self-paced,Job-seeking,20
+LRN-0049,Data Science,Weekend,,18
+LRN-0050,Web Dev,Weekday,Job-seeking,6
+LRN-0051,AI,Weekday,Employed,11
+LRN-0052,AI,Weekday,Employed,24
+LRN-0053,AI,Self-paced,Student,8
+LRN-0054,Data Science,Weekday,Employed,22
+LRN-0055,Web Dev,Self-paced,Job-seeking,7
+LRN-0056,Web Dev,Weekday,Job-seeking,21
+LRN-0057,AI,Self-paced,Job-seeking,22
+LRN-0058,Data Science,Weekday,Job-seeking,28
+LRN-0059,Data Science,Weekend,Employed,20
+LRN-0060,Web Dev,Weekday,Student,28
+LRN-0061,Cloud,Weekday,Student,6
+LRN-0062,Web Dev,Weekday,Job-seeking,13
+LRN-0063,Web Dev,Self-paced,Job-seeking,14
+LRN-0064,Data Science,Weekday,Job-seeking,10
+LRN-0065,Web Dev,Self-paced,Job-seeking,14
+LRN-0066,Data Science,Weekday,Employed,16
+LRN-0067,AI,Self-paced,Employed,20
+LRN-0068,Web Dev,Weekday,Job-seeking,16
+LRN-0069,Data Science,Weekday,Job-seeking,5
+LRN-0070,Web Dev,Weekend,Employed,19
+LRN-0071,AI,Weekend,Student,12
+LRN-0072,AI,Self-paced,Employed,5
+LRN-0073,Cloud,Weekday,Student,20
+LRN-0074,Data Science,Weekend,Employed,7
+LRN-0075,Data Science,Weekday,Job-seeking,9
+LRN-0076,AI,Weekday,Employed,30
+LRN-0077,AI,Self-paced,Employed,13
+LRN-0078,AI,Weekday,Student,6
+LRN-0079,Data Science,Weekend,Employed,29
+LRN-0080,Data Science,Weekend,Student,8
+LRN-0081,Cloud,Weekday,Job-seeking,5
+LRN-0082,Cloud,Weekday,Employed,23
+LRN-0083,Web Dev,Weekday,Student,25
+LRN-0084,Web Dev,Weekend,Job-seeking,17
+LRN-0085,Web Dev,Self-paced,Employed,28
+LRN-0086,Cloud,Weekend,Employed,3
+LRN-0087,AI,Weekend,Employed,24
+LRN-0088,Cloud,Weekend,Employed,22
+LRN-0089,Data Science,Weekend,Student,14
+LRN-0090,Data Science,Self-paced,Employed,28
+LRN-0091,Data Science,Weekday,Student,23
+LRN-0092,Web Dev,Weekday,Student,9
+LRN-0093,Cloud,Weekday,Job-seeking,25
+LRN-0094,AI,Weekday,Job-seeking,30
+LRN-0095,AI,Weekday,Student,15
+LRN-0096,Cloud,Weekday,Student,18
+LRN-0097,AI,Weekday,Employed,28
+LRN-0098,Data Science,Weekday,Employed,7
+LRN-0099,Data Science,Weekday,Student,17
+LRN-0100,Cloud,Self-paced,Employed,17
+LRN-0101,Cloud,Self-paced,Employed,29
+LRN-0102,Data Science,Weekend,Employed,4
+LRN-0103,Web Dev,Weekend,Job-seeking,4
+LRN-0104,AI,Self-paced,Student,21
+LRN-0105,AI,Weekday,Employed,21
+LRN-0106,Cloud,Self-paced,Job-seeking,23
+LRN-0107,Cloud,Weekend,Student,7
+LRN-0108,Web Dev,Self-paced,Job-seeking,29
+LRN-0109,Web Dev,Self-paced,Student,24
+LRN-0110,Cloud,Weekend,Employed,13
+LRN-0111,AI,Weekend,Job-seeking,27
+LRN-0112,Cloud,Weekday,Job-seeking,11
+LRN-0113,Data Science,Weekend,Employed,29
+LRN-0114,Cloud,Weekday,Student,9
+LRN-0115,AI,Self-paced,Student,7
+LRN-0116,AI,Weekend,Employed,23
+LRN-0117,AI,Self-paced,Student,6
+LRN-0118,Web Dev,Self-paced,Student,29
+LRN-0119,Cloud,Weekend,Job-seeking,27
+LRN-0120,Data Science,Weekday,Employed,27
+LRN-0121,Web Dev,Weekend,Employed,3
+LRN-0122,AI,Weekend,Job-seeking,23
+LRN-0123,Web Dev,Weekend,Employed,16
+LRN-0124,Data Science,Weekday,,18
+LRN-0125,Web Dev,Self-paced,Student,18
+LRN-0126,AI,Self-paced,Employed,27
+LRN-0127,Data Science,Weekend,Student,19
+LRN-0128,Data Science,Self-paced,Employed,6
+LRN-0129,Web Dev,Weekend,Job-seeking,10
+LRN-0130,AI,Self-paced,Employed,7
+LRN-0131,AI,Self-paced,Student,30
+LRN-0132,Cloud,Weekend,Job-seeking,10
+LRN-0133,Web Dev,Weekday,Job-seeking,11
+LRN-0134,Data Science,Weekend,Job-seeking,6
+LRN-0135,Data Science,Weekend,Employed,12
+LRN-0136,Cloud,Weekend,Job-seeking,11
+LRN-0137,Web Dev,Weekday,Employed,9
+LRN-0138,Data Science,Self-paced,Student,13
+LRN-0139,Cloud,Weekend,Student,29
+LRN-0140,Data Science,Weekday,Employed,13
+LRN-0141,Cloud,Weekday,Job-seeking,9
+LRN-0142,Cloud,Weekend,Student,19
+LRN-0143,Web Dev,Weekend,Job-seeking,9
+LRN-0144,AI,Weekend,Employed,22
+LRN-0145,Cloud,Weekday,Student,22
+LRN-0146,Web Dev,Weekday,Student,29
+LRN-0147,AI,Weekend,Student,27
+LRN-0148,Web Dev,Self-paced,Job-seeking,20
+LRN-0149,Web Dev,Weekend,Employed,5
+LRN-0150,Data Science,Self-paced,Student,17
+LRN-0151,Web Dev,Self-paced,Student,17
+LRN-0152,Web Dev,Self-paced,Job-seeking,28
+LRN-0153,Data Science,Weekday,Employed,30
+LRN-0154,Data Science,Self-paced,Employed,28
+LRN-0155,Web Dev,Weekend,Employed,7
+LRN-0156,Data Science,Weekday,Job-seeking,29
+LRN-0157,AI,Weekday,Employed,28
+LRN-0158,Data Science,Weekend,Employed,16
+LRN-0159,Web Dev,Weekend,Student,19
+LRN-0160,Data Science,Weekday,Student,4
+LRN-0161,Web Dev,Self-paced,Student,5
+LRN-0162,AI,Self-paced,Employed,11
+LRN-0163,Cloud,Self-paced,Student,8
+LRN-0164,Cloud,Weekday,Student,8
+LRN-0165,Cloud,Weekday,Employed,9
+LRN-0166,Data Science,Self-paced,Employed,24
+LRN-0167,AI,Weekend,Job-seeking,26
+LRN-0168,Web Dev,Weekend,Employed,27
+LRN-0169,Data Science,Self-paced,Student,19
+LRN-0170,Web Dev,Weekday,Employed,11
+LRN-0171,Data Science,Weekday,Job-seeking,23
+LRN-0172,AI,Weekend,Job-seeking,6
+LRN-0173,Data Science,Self-paced,Employed,20
+LRN-0174,Cloud,Weekend,Job-seeking,30
+LRN-0175,Data Science,Weekday,Job-seeking,19
+LRN-0176,Web Dev,Weekday,Employed,19
+LRN-0177,AI,Weekend,Job-seeking,15
+LRN-0178,Web Dev,Weekend,Employed,22
+LRN-0179,Web Dev,Self-paced,Employed,5
+LRN-0180,Data Science,Weekday,Student,5
+LRN-0181,Web Dev,Self-paced,Job-seeking,27
+LRN-0182,Web Dev,Self-paced,Job-seeking,30
+LRN-0183,Web Dev,Self-paced,Job-seeking,28
+LRN-0184,Web Dev,Self-paced,Student,6
+LRN-0185,Data Science,Weekday,Job-seeking,7
+LRN-0186,Data Science,Weekday,Job-seeking,3
+LRN-0187,AI,Weekday,Employed,15
+LRN-0188,AI,Weekend,Job-seeking,12
+LRN-0189,Data Science,Self-paced,Employed,28
+LRN-0190,AI,Weekend,,14
+LRN-0191,Data Science,Weekday,Student,19
+LRN-0192,AI,Weekend,Employed,23
+LRN-0193,Cloud,Weekend,Job-seeking,25
+LRN-0194,AI,Self-paced,Employed,12
+LRN-0195,AI,Self-paced,Student,8
+LRN-0196,Web Dev,Weekend,Employed,26
+LRN-0197,Web Dev,Weekday,Job-seeking,22
+LRN-0198,AI,Weekday,Student,17
+LRN-0199,Data Science,Weekend,Employed,29
+LRN-0200,AI,Weekend,Employed,10
+LRN-0201,Data Science,Self-paced,Employed,10
+LRN-0202,AI,Weekday,Employed,28
+LRN-0203,Data Science,Weekend,Employed,30
+LRN-0204,Data Science,Weekend,Employed,24
+LRN-0205,AI,Weekday,Student,25
+LRN-0206,Cloud,Weekend,Employed,3
+LRN-0207,AI,Weekday,Employed,4
+LRN-0208,AI,Weekend,Student,5
+LRN-0209,Cloud,Self-paced,Student,24
+LRN-0210,Cloud,Weekday,Job-seeking,25
+LRN-0211,AI,Self-paced,Student,4
+LRN-0212,Data Science,Weekday,Employed,28
+LRN-0213,Web Dev,Weekend,Employed,8
+LRN-0214,Cloud,Self-paced,Employed,13
+LRN-0215,Web Dev,Weekday,Employed,12
+LRN-0216,Cloud,Weekday,Job-seeking,26
+LRN-0217,Web Dev,Self-paced,Job-seeking,24
+LRN-0218,Data Science,Weekday,Job-seeking,15
+LRN-0219,AI,Weekend,Job-seeking,18
+LRN-0220,Cloud,Weekday,Student,12
+LRN-0221,AI,Self-paced,Student,11
+LRN-0222,AI,Weekday,Employed,25
+LRN-0223,AI,Self-paced,Employed,15
+LRN-0224,Web Dev,Weekday,Student,17
+LRN-0225,Web Dev,Weekend,Student,28
+LRN-0226,Web Dev,Self-paced,Job-seeking,26
+LRN-0227,Cloud,Self-paced,Employed,20
+LRN-0228,AI,Weekend,Job-seeking,5
+LRN-0229,Web Dev,Weekday,Job-seeking,4
+LRN-0230,AI,Weekday,Employed,7
+LRN-0231,AI,Weekday,Job-seeking,23
+LRN-0232,Web Dev,Weekday,Job-seeking,24
+LRN-0233,Web Dev,Weekday,Student,21
+LRN-0234,Cloud,Self-paced,Student,8
+LRN-0235,Data Science,Weekend,Job-seeking,11
+LRN-0236,Cloud,Weekend,Employed,5
+LRN-0237,AI,Self-paced,Job-seeking,4
+LRN-0238,Web Dev,Weekday,Job-seeking,28
+LRN-0239,Cloud,Weekday,Student,26
+LRN-0240,Cloud,Weekday,Employed,7
+LRN-0241,Web Dev,Weekend,Employed,14
+LRN-0242,Cloud,Self-paced,Job-seeking,25
+LRN-0243,AI,Weekend,Employed,24
+LRN-0244,Cloud,Weekday,Student,23
+LRN-0245,Cloud,Self-paced,Employed,27
+LRN-0246,AI,Self-paced,Employed,9
+LRN-0247,AI,Weekday,Student,20
+LRN-0248,AI,Weekend,Student,12
+LRN-0249,Data Science,Weekend,Student,20
+LRN-0250,Data Science,Weekend,Job-seeking,10
+LRN-0251,Data Science,Weekend,Employed,3
+LRN-0252,Web Dev,Weekend,Job-seeking,30
+LRN-0253,AI,Weekend,Job-seeking,18
+LRN-0254,Web Dev,Self-paced,Student,6
+LRN-0255,Cloud,Weekday,Job-seeking,20
+LRN-0256,Data Science,Self-paced,Job-seeking,8
+LRN-0257,Data Science,Weekend,Job-seeking,9
+LRN-0258,Web Dev,Weekend,Student,23
+LRN-0259,Data Science,Weekday,Job-seeking,29
+LRN-0260,Web Dev,Weekday,Job-seeking,8
+LRN-0261,Data Science,Self-paced,Job-seeking,18
+LRN-0262,Cloud,Weekend,Employed,22
+LRN-0263,AI,Self-paced,Job-seeking,9
+LRN-0264,Data Science,Weekend,Employed,23
+LRN-0265,Data Science,Weekend,Job-seeking,9
+LRN-0266,Web Dev,Weekday,Student,18
+LRN-0267,AI,Weekend,Student,5
+LRN-0268,Cloud,Weekday,,30
+LRN-0269,AI,Weekday,Student,27
+LRN-0270,Web Dev,Weekend,Job-seeking,10
+LRN-0271,AI,Weekend,,3
+LRN-0272,AI,Weekday,Employed,15
+LRN-0273,Web Dev,Weekday,Student,27
+LRN-0274,Data Science,Weekday,Student,21
+LRN-0275,Data Science,Weekday,Employed,11
+LRN-0276,Cloud,Weekday,Job-seeking,15
+LRN-0277,AI,Self-paced,Job-seeking,22
+LRN-0278,AI,Weekday,Job-seeking,4
+LRN-0279,Data Science,Weekend,Employed,10
+LRN-0280,AI,Weekend,Job-seeking,19
+LRN-0281,Web Dev,Self-paced,Job-seeking,16
+LRN-0282,AI,Weekend,Employed,28
+LRN-0283,Cloud,Self-paced,Job-seeking,5
+LRN-0284,AI,Self-paced,,25
+LRN-0285,Cloud,Weekend,Job-seeking,26
+LRN-0286,Data Science,Weekend,Employed,10
+LRN-0287,AI,Weekday,Job-seeking,28
+LRN-0288,AI,Weekday,Employed,21
+LRN-0289,Web Dev,Self-paced,Employed,16
+LRN-0290,Data Science,Self-paced,Employed,30
+LRN-0291,Web Dev,Self-paced,Job-seeking,21
+LRN-0292,Cloud,Self-paced,Employed,13
+LRN-0293,Web Dev,Self-paced,Job-seeking,17
+LRN-0294,Web Dev,Self-paced,Job-seeking,28
+LRN-0295,Web Dev,Self-paced,Employed,10
+LRN-0296,Web Dev,Self-paced,Employed,17
+LRN-0297,Data Science,Weekday,Job-seeking,17
+LRN-0298,Data Science,Weekend,Student,21
+LRN-0299,Cloud,Self-paced,Job-seeking,22
+LRN-0300,AI,Weekend,Employed,28
+LRN-0301,Data Science,Weekday,Student,29
+LRN-0302,AI,Weekday,Employed,27
+LRN-0303,AI,Weekend,Student,7
+LRN-0304,Data Science,Weekend,Job-seeking,18
+LRN-0305,Web Dev,Weekday,Student,11
+LRN-0306,Cloud,Self-paced,Student,24
+LRN-0307,AI,Self-paced,Job-seeking,28
+LRN-0308,Data Science,Weekend,Job-seeking,3
+LRN-0309,Web Dev,Weekday,Student,19
+LRN-0310,AI,Weekend,Student,4
+LRN-0311,AI,Weekend,Job-seeking,14
+LRN-0312,Cloud,Weekend,Student,28
+LRN-0313,AI,Weekday,Student,16
+LRN-0314,Web Dev,Weekday,Student,17
+LRN-0315,Cloud,Self-paced,Employed,17
+LRN-0316,Web Dev,Weekday,Student,21
+LRN-0317,Web Dev,Weekend,Employed,22
+LRN-0318,Cloud,Weekend,Employed,12
+LRN-0319,AI,Self-paced,Employed,4
+LRN-0320,Cloud,Weekend,Employed,29
+LRN-0321,Data Science,Self-paced,,14
+LRN-0322,Data Science,Self-paced,Employed,15
+LRN-0323,Cloud,Weekday,Student,29
+LRN-0324,AI,Self-paced,Job-seeking,9
+LRN-0325,Cloud,Self-paced,Student,8
+LRN-0326,AI,Weekend,Job-seeking,25
+LRN-0327,Cloud,Self-paced,Job-seeking,4
+LRN-0328,Cloud,Weekday,Employed,20
+LRN-0329,Web Dev,Self-paced,Job-seeking,30
+LRN-0330,Data Science,Weekend,Student,22
+LRN-0331,Cloud,Self-paced,Employed,6
+LRN-0332,Web Dev,Weekday,Employed,6
+LRN-0333,Web Dev,Weekend,Job-seeking,25
+LRN-0334,Web Dev,Weekday,Student,4
+LRN-0335,AI,Self-paced,Employed,10
+LRN-0336,AI,Self-paced,Job-seeking,22
+LRN-0337,AI,Weekend,Student,19
+LRN-0338,Cloud,Weekend,Employed,27
+LRN-0339,AI,Weekend,Job-seeking,26
+LRN-0340,Cloud,Self-paced,Job-seeking,4
+LRN-0341,Data Science,Weekday,Job-seeking,14
+LRN-0342,Cloud,Self-paced,Employed,5
+LRN-0343,Cloud,Self-paced,Student,26
+LRN-0344,Data Science,Self-paced,Job-seeking,22
+LRN-0345,Web Dev,Weekday,,7
+LRN-0346,Web Dev,Weekend,Employed,23
+LRN-0347,AI,Self-paced,Student,21
+LRN-0348,Web Dev,Weekend,Employed,19
+LRN-0349,Cloud,Self-paced,,9
+LRN-0350,Cloud,Weekend,Student,18
+LRN-0351,Data Science,Weekday,Student,3
+LRN-0352,AI,Weekend,Job-seeking,25
+LRN-0353,Cloud,Weekend,Student,19
+LRN-0354,AI,Self-paced,Student,17
+LRN-0355,AI,Weekday,Student,10
+LRN-0356,Data Science,Weekend,Employed,27
+LRN-0357,Web Dev,Self-paced,Job-seeking,8
+LRN-0358,Web Dev,Self-paced,Job-seeking,19
+LRN-0359,AI,Weekend,Employed,15
+LRN-0360,AI,Weekday,Student,9
+LRN-0361,Cloud,Self-paced,Student,21
+LRN-0362,Cloud,Weekday,Job-seeking,14
+LRN-0363,Data Science,Self-paced,Student,4
+LRN-0364,AI,Weekday,Employed,12
+LRN-0365,Data Science,Weekend,Employed,14
+LRN-0366,AI,Weekday,Job-seeking,20
+LRN-0367,AI,Weekend,Employed,29
+LRN-0368,AI,Weekend,Job-seeking,8
+LRN-0369,Web Dev,Self-paced,Job-seeking,28
+LRN-0370,Web Dev,Weekend,Job-seeking,17
+LRN-0371,AI,Self-paced,Student,20
+LRN-0372,Data Science,Weekday,Employed,10
+LRN-0373,Cloud,Self-paced,Employed,14
+LRN-0374,AI,Weekday,Job-seeking,13
+LRN-0375,Data Science,Self-paced,Employed,26
+LRN-0376,Web Dev,Weekday,Employed,7
+LRN-0377,Cloud,Weekday,Employed,5
+LRN-0378,Web Dev,Weekday,Job-seeking,29
+LRN-0379,AI,Weekday,Student,10
+LRN-0380,AI,Self-paced,Employed,11
+LRN-0381,Web Dev,Weekday,Employed,20
+LRN-0382,AI,Weekend,Student,5
+LRN-0383,Cloud,Weekend,Student,15
+LRN-0384,Data Science,Weekend,Employed,6
+LRN-0385,Data Science,Weekend,Employed,15
+LRN-0386,Data Science,Self-paced,Student,19
+LRN-0387,AI,Self-paced,Employed,5
+LRN-0388,Web Dev,Self-paced,Student,12
+LRN-0389,Cloud,Self-paced,Employed,12
+LRN-0390,AI,Weekday,Job-seeking,3
+LRN-0391,Web Dev,Weekday,Employed,17
+LRN-0392,Cloud,Self-paced,Employed,30
+LRN-0393,Data Science,Weekend,Job-seeking,21
+LRN-0394,AI,Self-paced,Job-seeking,6
+LRN-0395,AI,Self-paced,Employed,19
+LRN-0396,Data Science,Weekday,Employed,20
+LRN-0397,AI,Weekend,Job-seeking,28
+LRN-0398,Cloud,Self-paced,Job-seeking,23
+LRN-0399,AI,Weekend,Job-seeking,22
+LRN-0400,Data Science,Weekday,Job-seeking,4
+LRN-0401,Cloud,Weekday,Employed,29
+LRN-0402,AI,Weekday,Job-seeking,24
+LRN-0403,AI,Weekend,Job-seeking,27
+LRN-0404,Data Science,Weekday,,4
+LRN-0405,AI,Weekday,Employed,6
+LRN-0406,Web Dev,Weekday,Student,3
+LRN-0407,Cloud,Weekend,Student,26
+LRN-0408,Web Dev,Weekday,Job-seeking,7
+LRN-0409,Web Dev,Weekend,Student,23
+LRN-0410,AI,Weekday,Employed,10
+LRN-0411,Web Dev,Self-paced,Student,11
+LRN-0412,Web Dev,Self-paced,Job-seeking,25
+LRN-0413,AI,Weekend,Employed,17
+LRN-0414,AI,Weekend,Job-seeking,18
+LRN-0415,Data Science,Self-paced,Employed,18
+LRN-0416,Data Science,Weekend,Student,12
+LRN-0417,Cloud,Weekend,Employed,21
+LRN-0418,Cloud,Self-paced,Employed,22
+LRN-0419,Data Science,Weekend,Job-seeking,22
+LRN-0420,AI,Self-paced,Student,22
+LRN-0421,Cloud,Weekday,Employed,7
+LRN-0422,Web Dev,Self-paced,Job-seeking,3
+LRN-0423,Data Science,Weekend,Student,22
+LRN-0424,AI,Self-paced,,26
+LRN-0425,Data Science,Self-paced,Student,23
+LRN-0426,AI,Weekday,Job-seeking,13
+LRN-0427,Cloud,Weekday,Job-seeking,25
+LRN-0428,Cloud,Self-paced,Employed,25
+LRN-0429,Web Dev,Self-paced,Employed,9
+LRN-0430,Web Dev,Weekday,Employed,14
+LRN-0431,Cloud,Weekend,Student,25
+LRN-0432,AI,Weekend,Job-seeking,6
+LRN-0433,Cloud,Weekday,Student,5
+LRN-0434,Data Science,Weekday,Employed,12
+LRN-0435,Cloud,Weekday,Job-seeking,11
+LRN-0436,Data Science,Weekday,Student,16
+LRN-0437,Web Dev,Self-paced,Employed,15
+LRN-0438,Cloud,Weekend,Employed,16
+LRN-0439,Web Dev,Self-paced,Student,26
+LRN-0440,Cloud,Self-paced,Student,16
+LRN-0441,Data Science,Weekend,Job-seeking,14
+LRN-0442,AI,Weekday,Employed,12
+LRN-0443,Cloud,Self-paced,Student,27
+LRN-0444,Cloud,Weekend,Student,16
+LRN-0445,Cloud,Self-paced,Employed,10
+LRN-0446,Cloud,Self-paced,Job-seeking,7
+LRN-0447,AI,Weekday,Employed,7
+LRN-0448,Data Science,Self-paced,Employed,11
+LRN-0449,AI,Self-paced,Employed,28
+LRN-0450,AI,Weekday,Employed,17
+LRN-0451,Web Dev,Weekday,Employed,5
+LRN-0452,Web Dev,Self-paced,Employed,22
+LRN-0453,AI,Weekday,Employed,8
+LRN-0454,AI,Self-paced,Employed,5
+LRN-0455,Data Science,Self-paced,Employed,5
+LRN-0456,AI,Self-paced,Student,6
+LRN-0457,Data Science,Self-paced,Employed,20
+LRN-0458,Web Dev,Self-paced,Student,21
+LRN-0459,AI,Weekend,Job-seeking,6
+LRN-0460,Cloud,Weekday,Employed,11
+LRN-0461,Web Dev,Weekend,Employed,7
+LRN-0462,Data Science,Self-paced,Job-seeking,24
+LRN-0463,Data Science,Weekend,Employed,25
+LRN-0464,Cloud,Self-paced,Job-seeking,30
+LRN-0465,Data Science,Self-paced,Job-seeking,29
+LRN-0466,Cloud,Self-paced,Job-seeking,5
+LRN-0467,AI,Weekend,Employed,14
+LRN-0468,Cloud,Weekend,Student,27
+LRN-0469,AI,Weekend,Employed,28
+LRN-0470,Data Science,Weekend,,28
+LRN-0471,AI,Self-paced,Job-seeking,7
+LRN-0472,AI,Weekend,Student,12
+LRN-0473,Data Science,Self-paced,Job-seeking,15
+LRN-0474,Data Science,Weekday,Student,15
+LRN-0475,Cloud,Self-paced,Employed,10
+LRN-0476,AI,Weekend,Student,26
+LRN-0477,Web Dev,Weekday,Student,28
+LRN-0478,Cloud,Self-paced,Job-seeking,19
+LRN-0479,Data Science,Self-paced,Employed,9
+LRN-0480,AI,Weekend,Student,19
+LRN-0481,Cloud,Weekday,Student,14
+LRN-0482,AI,Weekday,Job-seeking,22
+LRN-0483,Cloud,Weekday,Student,7
+LRN-0484,Web Dev,Weekend,Job-seeking,7
+LRN-0485,Data Science,Weekend,Student,28
+LRN-0486,Web Dev,Weekday,Job-seeking,23
+LRN-0487,Cloud,Weekday,Student,3
+LRN-0488,AI,Self-paced,Job-seeking,23
+LRN-0489,Cloud,Weekend,Student,26
+LRN-0490,Web Dev,Self-paced,Student,13
+LRN-0491,AI,Weekday,Employed,4
+LRN-0492,Data Science,Weekend,Student,17
+LRN-0493,Web Dev,Weekday,Job-seeking,7
+LRN-0494,Data Science,Weekend,,22
+LRN-0495,Data Science,Weekend,Job-seeking,28
+LRN-0496,Cloud,Self-paced,Student,3
+LRN-0497,AI,Weekend,Job-seeking,3
+LRN-0498,Web Dev,Weekend,Student,29
+LRN-0499,AI,Weekday,Employed,3
+LRN-0500,Cloud,Weekend,Student,27
+LRN-0501,Cloud,Weekend,Student,25
+LRN-0502,Web Dev,Self-paced,Job-seeking,10
+LRN-0503,AI,Weekday,Employed,11
+LRN-0504,Data Science,Weekend,Student,5
+LRN-0505,Web Dev,Weekend,Job-seeking,5
+LRN-0506,Web Dev,Weekend,Job-seeking,9
+LRN-0507,Web Dev,Self-paced,Employed,23
+LRN-0508,Data Science,Self-paced,Employed,23
+LRN-0509,Cloud,Self-paced,Student,11
+LRN-0510,Web Dev,Self-paced,,24
+LRN-0511,Data Science,Self-paced,,13
+LRN-0512,Data Science,Weekend,Student,24
+LRN-0513,Cloud,Weekend,Employed,11
+LRN-0514,Cloud,Self-paced,Student,28
+LRN-0515,Web Dev,Weekday,Job-seeking,19
+LRN-0516,Web Dev,Weekday,Student,4
+LRN-0517,Web Dev,Weekday,Student,8
+LRN-0518,Data Science,Self-paced,Student,25
+LRN-0519,AI,Self-paced,Employed,3
+LRN-0520,Web Dev,Weekend,Job-seeking,17
+LRN-0521,Cloud,Weekend,Job-seeking,5
+LRN-0522,Cloud,Weekday,Job-seeking,15
+LRN-0523,Web Dev,Self-paced,Student,19
+LRN-0524,Data Science,Self-paced,Job-seeking,20
+LRN-0525,AI,Self-paced,Student,22
+LRN-0526,Cloud,Self-paced,Employed,7
+LRN-0527,Data Science,Self-paced,Student,9
+LRN-0528,Web Dev,Self-paced,Employed,27
+LRN-0529,AI,Self-paced,Student,16
+LRN-0530,Cloud,Weekday,Job-seeking,18
+LRN-0531,Web Dev,Self-paced,Student,28
+LRN-0532,Data Science,Weekday,Student,24
+LRN-0533,Data Science,Weekend,Job-seeking,23
+LRN-0534,Web Dev,Weekend,Job-seeking,23
+LRN-0535,Data Science,Self-paced,Job-seeking,5
+LRN-0536,Cloud,Weekend,Employed,3
+LRN-0537,Web Dev,Weekday,Employed,13
+LRN-0538,AI,Weekday,Student,7
+LRN-0539,Web Dev,Self-paced,Student,24
+LRN-0540,Data Science,Weekday,Job-seeking,13
+LRN-0541,AI,Self-paced,Student,23
+LRN-0542,AI,Weekday,Job-seeking,30
+LRN-0543,Web Dev,Weekday,Employed,9
+LRN-0544,AI,Weekend,Student,29
+LRN-0545,Web Dev,Weekday,Student,27
+LRN-0546,Web Dev,Weekend,Employed,8
+LRN-0547,Cloud,Weekend,Employed,8
+LRN-0548,Data Science,Self-paced,Job-seeking,23
+LRN-0549,Data Science,Self-paced,Employed,3
+LRN-0550,AI,Self-paced,Employed,15
+LRN-0551,Cloud,Self-paced,Student,21
+LRN-0552,Cloud,Weekend,Student,29
+LRN-0553,Data Science,Weekend,Employed,3
+LRN-0554,Cloud,Weekend,Student,10
+LRN-0555,Data Science,Weekday,Job-seeking,17
+LRN-0556,AI,Self-paced,Employed,3
+LRN-0557,AI,Weekend,Job-seeking,22
+LRN-0558,Cloud,Weekend,Employed,15
+LRN-0559,Web Dev,Weekday,,20
+LRN-0560,Cloud,Weekday,Student,17
+LRN-0561,Cloud,Self-paced,Employed,6
+LRN-0562,Data Science,Weekday,Student,11
+LRN-0563,Data Science,Self-paced,Job-seeking,6
+LRN-0564,Data Science,Weekday,Job-seeking,15
+LRN-0565,AI,Weekend,Job-seeking,13
+LRN-0566,Data Science,Weekend,Employed,27
+LRN-0567,Cloud,Self-paced,Job-seeking,13
+LRN-0568,Web Dev,Weekday,,22
+LRN-0569,AI,Self-paced,Job-seeking,5
+LRN-0570,Cloud,Weekday,Job-seeking,7
+LRN-0571,Cloud,Weekend,Job-seeking,21
+LRN-0572,Cloud,Weekday,Employed,16
+LRN-0573,AI,Weekend,Employed,14
+LRN-0574,Web Dev,Weekend,Job-seeking,19
+LRN-0575,Cloud,Weekday,Employed,14
+LRN-0576,Cloud,Self-paced,,12
+LRN-0577,Data Science,Weekday,,24
+LRN-0578,Cloud,Weekend,Job-seeking,19
+LRN-0579,AI,Self-paced,Student,5
+LRN-0580,Cloud,Weekend,Employed,23
+LRN-0581,Data Science,Self-paced,Employed,27
+LRN-0582,Data Science,Self-paced,Employed,3
+LRN-0583,Data Science,Self-paced,Job-seeking,5
+LRN-0584,AI,Weekday,Employed,8
+LRN-0585,Web Dev,Weekend,Employed,15
+LRN-0586,Web Dev,Weekday,Employed,15
+LRN-0587,Web Dev,Weekday,Job-seeking,24
+LRN-0588,Web Dev,Weekday,Employed,10
+LRN-0589,AI,Self-paced,Job-seeking,21
+LRN-0590,Data Science,Weekday,Employed,27
+LRN-0591,Cloud,Weekday,Job-seeking,22
+LRN-0592,Web Dev,Self-paced,Employed,4
+LRN-0593,Cloud,Weekend,Student,29
+LRN-0594,Data Science,Weekday,Job-seeking,25
+LRN-0595,AI,Weekend,Employed,19
+LRN-0596,AI,Self-paced,Employed,11
+LRN-0597,Data Science,Weekend,Job-seeking,25
+LRN-0598,Cloud,Weekend,Employed,22
+LRN-0599,Cloud,Weekend,Student,11
+LRN-0600,Cloud,Self-paced,Student,23
+LRN-0601,AI,Self-paced,Employed,15
+LRN-0602,Web Dev,Weekday,Employed,23
+LRN-0603,Web Dev,Weekend,Student,5
+LRN-0604,Data Science,Weekend,Student,18
+LRN-0605,AI,Weekend,Employed,23
+LRN-0606,Data Science,Weekday,Employed,22
+LRN-0607,Data Science,Weekend,Employed,16
+LRN-0608,Cloud,Weekday,Employed,16
+LRN-0609,Cloud,Self-paced,Employed,5
+LRN-0610,Data Science,Weekday,Student,7
+LRN-0611,AI,Self-paced,Student,30
+LRN-0612,AI,Weekday,Student,10
+LRN-0613,Web Dev,Weekday,,15
+LRN-0614,Cloud,Weekday,Job-seeking,18
+LRN-0615,Web Dev,Self-paced,Employed,28
+LRN-0616,Cloud,Self-paced,Student,16
+LRN-0617,Data Science,Weekday,Employed,28
+LRN-0618,AI,Weekend,,9
+LRN-0619,AI,Weekend,Employed,14
+LRN-0620,AI,Self-paced,Student,28
+LRN-0621,AI,Weekday,Student,14
+LRN-0622,Web Dev,Weekend,Student,30
+LRN-0623,Web Dev,Weekday,Employed,27
+LRN-0624,AI,Self-paced,,15
+LRN-0625,Cloud,Weekday,Job-seeking,13
+LRN-0626,AI,Weekday,Employed,13
+LRN-0627,Web Dev,Self-paced,Employed,27
+LRN-0628,Data Science,Weekday,,28
+LRN-0629,Cloud,Self-paced,Employed,5
+LRN-0630,Web Dev,Weekend,Employed,11
+LRN-0631,Cloud,Weekday,Student,8
+LRN-0632,AI,Weekday,Student,8
+LRN-0633,Cloud,Weekday,Employed,8
+LRN-0634,Cloud,Self-paced,Job-seeking,24
+LRN-0635,AI,Self-paced,Student,7
+LRN-0636,AI,Weekday,,29
+LRN-0637,Cloud,Weekend,Employed,26
+LRN-0638,Cloud,Weekend,Job-seeking,6
+LRN-0639,AI,Weekday,Student,13
+LRN-0640,AI,Weekday,Student,14
+LRN-0641,Data Science,Weekday,Employed,9
+LRN-0642,Cloud,Weekend,Job-seeking,29
+LRN-0643,Data Science,Weekday,Student,5
+LRN-0644,Web Dev,Self-paced,Student,11
+LRN-0645,Data Science,Weekend,Job-seeking,24
+LRN-0646,Web Dev,Self-paced,,21
+LRN-0647,Cloud,Self-paced,Employed,9
+LRN-0648,Data Science,Weekday,Employed,18
+LRN-0649,Web Dev,Self-paced,Employed,18
+LRN-0650,Data Science,Weekend,Job-seeking,27
+LRN-0651,Cloud,Weekday,Employed,14
+LRN-0652,Web Dev,Self-paced,Employed,17
+LRN-0653,Cloud,Self-paced,Student,24
+LRN-0654,AI,Weekday,Job-seeking,18
+LRN-0655,AI,Weekday,Employed,17
+LRN-0656,Cloud,Weekend,Student,24
+LRN-0657,Data Science,Self-paced,Employed,29
+LRN-0658,AI,Weekday,Job-seeking,29
+LRN-0659,AI,Self-paced,Job-seeking,22
+LRN-0660,Data Science,Self-paced,Job-seeking,15
+LRN-0661,Cloud,Self-paced,Employed,26
+LRN-0662,Cloud,Self-paced,Student,16
+LRN-0663,Web Dev,Self-paced,Job-seeking,7
+LRN-0664,Cloud,Weekend,Job-seeking,12
+LRN-0665,Cloud,Weekend,Job-seeking,24
+LRN-0666,Web Dev,Weekday,Job-seeking,6
+LRN-0667,AI,Self-paced,Job-seeking,8
+LRN-0668,Web Dev,Weekday,Job-seeking,9
+LRN-0669,Cloud,Self-paced,Student,8
+LRN-0670,Cloud,Self-paced,Student,27
+LRN-0671,Cloud,Weekday,Job-seeking,12
+LRN-0672,Data Science,Weekend,Student,17
+LRN-0673,Web Dev,Self-paced,Student,13
+LRN-0674,Cloud,Self-paced,Student,11
+LRN-0675,Cloud,Self-paced,Student,15
+LRN-0676,Cloud,Self-paced,Student,24
+LRN-0677,Cloud,Self-paced,Job-seeking,29
+LRN-0678,Web Dev,Self-paced,Student,20
+LRN-0679,AI,Weekend,Job-seeking,26
+LRN-0680,Cloud,Weekend,Job-seeking,24
+LRN-0681,AI,Self-paced,Student,26
+LRN-0682,Web Dev,Self-paced,Job-seeking,9
+LRN-0683,AI,Self-paced,Job-seeking,30
+LRN-0684,Data Science,Weekday,Job-seeking,28
+LRN-0685,Cloud,Self-paced,Job-seeking,20
+LRN-0686,Data Science,Self-paced,Employed,7
+LRN-0687,AI,Weekend,Student,19
+LRN-0688,Data Science,Self-paced,Job-seeking,4
+LRN-0689,Data Science,Weekday,Student,25
+LRN-0690,Cloud,Weekend,Job-seeking,19
+LRN-0691,Data Science,Weekend,Student,30
+LRN-0692,Data Science,Weekend,Job-seeking,7
+LRN-0693,AI,Weekend,Employed,22
+LRN-0694,Data Science,Weekday,Employed,19
+LRN-0695,Web Dev,Weekend,Student,23
+LRN-0696,Data Science,Weekday,,11
+LRN-0697,AI,Weekday,Job-seeking,3
+LRN-0698,AI,Weekday,Employed,27
+LRN-0699,Cloud,Weekday,,3
+LRN-0700,Cloud,Weekend,Employed,26
+LRN-0701,Cloud,Weekday,Job-seeking,26
+LRN-0702,AI,Weekday,Employed,5
+LRN-0703,Web Dev,Self-paced,Job-seeking,3
+LRN-0704,Web Dev,Weekday,Employed,29
+LRN-0705,Cloud,Weekend,Job-seeking,17
+LRN-0706,Web Dev,Weekend,Employed,9
+LRN-0707,AI,Weekend,Student,24
+LRN-0708,AI,Weekday,Employed,5
+LRN-0709,AI,Weekday,Employed,22
+LRN-0710,AI,Self-paced,Employed,19
+LRN-0711,Cloud,Self-paced,Employed,18
+LRN-0712,Data Science,Self-paced,Student,25
+LRN-0713,Cloud,Self-paced,Job-seeking,17
+LRN-0714,Web Dev,Weekday,Employed,14
+LRN-0715,Web Dev,Weekend,Job-seeking,6
+LRN-0716,AI,Weekday,Job-seeking,24
+LRN-0717,AI,Weekend,Employed,16
+LRN-0718,Web Dev,Weekday,Employed,15
+LRN-0719,Data Science,Self-paced,Student,22
+LRN-0720,Web Dev,Weekend,Job-seeking,9
+LRN-0721,Data Science,Self-paced,Student,8
+LRN-0722,AI,Weekday,Employed,17
+LRN-0723,AI,Weekday,Employed,10
+LRN-0724,Cloud,Weekday,Student,3
+LRN-0725,AI,Self-paced,Job-seeking,26
+LRN-0726,AI,Weekend,Employed,8
+LRN-0727,AI,Weekend,Student,5
+LRN-0728,Data Science,Weekday,Job-seeking,5
+LRN-0729,AI,Weekday,Employed,21
+LRN-0730,Data Science,Weekend,Job-seeking,9
+LRN-0731,AI,Weekend,Employed,14
+LRN-0732,Cloud,Weekday,,7
+LRN-0733,Web Dev,Self-paced,Employed,18
+LRN-0734,Data Science,Self-paced,Job-seeking,26
+LRN-0735,AI,Self-paced,Employed,23
+LRN-0736,AI,Weekday,Job-seeking,21
+LRN-0737,Web Dev,Weekday,Job-seeking,16
+LRN-0738,AI,Weekday,Employed,20
+LRN-0739,Data Science,Weekend,Employed,9
+LRN-0740,AI,Weekday,Employed,15
+LRN-0741,Data Science,Weekend,Job-seeking,29
+LRN-0742,Data Science,Weekday,Employed,11
+LRN-0743,Cloud,Self-paced,,8
+LRN-0744,AI,Self-paced,Employed,14
+LRN-0745,AI,Self-paced,Job-seeking,26
+LRN-0746,Web Dev,Weekend,Employed,21
+LRN-0747,AI,Weekend,Job-seeking,29
+LRN-0748,Cloud,Weekday,Employed,4
+LRN-0749,AI,Weekday,Employed,23
+LRN-0750,AI,Weekday,Student,4
+LRN-0751,Cloud,Weekday,Job-seeking,23
+LRN-0752,Data Science,Weekday,,19
+LRN-0753,AI,Weekday,Student,25
+LRN-0754,Data Science,Weekend,Employed,8
+LRN-0755,AI,Self-paced,Student,23
+LRN-0756,Cloud,Self-paced,Job-seeking,11
+LRN-0757,Web Dev,Weekend,Job-seeking,8
+LRN-0758,AI,Weekend,Employed,28
+LRN-0759,Cloud,Self-paced,Student,18
+LRN-0760,Web Dev,Self-paced,Employed,24
+LRN-0761,AI,Weekend,Job-seeking,21
+LRN-0762,Cloud,Weekday,Employed,7
+LRN-0763,Web Dev,Weekend,Employed,14
+LRN-0764,Cloud,Weekend,Job-seeking,11
+LRN-0765,Cloud,Weekend,Employed,10
+LRN-0766,AI,Weekday,Job-seeking,19
+LRN-0767,Web Dev,Weekday,Student,14
+LRN-0768,Cloud,Weekday,Job-seeking,10
+LRN-0769,Cloud,Weekend,Student,7
+LRN-0770,Web Dev,Weekend,Student,25
+LRN-0771,AI,Weekend,Job-seeking,5
+LRN-0772,AI,Weekend,Job-seeking,23
+LRN-0773,Cloud,Weekday,Student,9
+LRN-0774,Cloud,Self-paced,Employed,24
+LRN-0775,AI,Weekend,Student,4
+LRN-0776,AI,Self-paced,Employed,7
+LRN-0777,AI,Self-paced,Job-seeking,11
+LRN-0778,Web Dev,Self-paced,Employed,18
+LRN-0779,AI,Self-paced,Employed,5
+LRN-0780,Web Dev,Self-paced,Employed,12
+LRN-0781,Cloud,Weekend,Employed,26
+LRN-0782,Data Science,Self-paced,Student,24
+LRN-0783,Data Science,Self-paced,Job-seeking,18
+LRN-0784,Cloud,Self-paced,Student,22
+LRN-0785,Data Science,Weekend,Student,19
+LRN-0786,Data Science,Weekday,Employed,23
+LRN-0787,Cloud,Weekday,Job-seeking,19
+LRN-0788,Data Science,Weekend,Student,9
+LRN-0789,Data Science,Weekend,Employed,30
+LRN-0790,Data Science,Weekend,Job-seeking,20
+LRN-0791,AI,Weekend,Employed,26
+LRN-0792,AI,Self-paced,Student,22
+LRN-0793,Web Dev,Weekend,Job-seeking,15
+LRN-0794,AI,Weekday,Student,18
+LRN-0795,AI,Self-paced,Employed,30
+LRN-0796,Cloud,Weekend,Job-seeking,15
+LRN-0797,AI,Weekday,Employed,11
+LRN-0798,Data Science,Weekend,Job-seeking,17
+LRN-0799,Web Dev,Weekday,,24
+LRN-0800,AI,Weekend,Student,18
+LRN-0801,Data Science,Weekday,Job-seeking,12
+LRN-0802,AI,Weekend,Job-seeking,16
+LRN-0803,Cloud,Self-paced,Employed,3
+LRN-0804,AI,Weekday,Student,24
+LRN-0805,AI,Self-paced,Job-seeking,5
+LRN-0806,Web Dev,Weekday,Employed,19
+LRN-0807,Web Dev,Weekend,Employed,12
+LRN-0808,Data Science,Self-paced,,17
+LRN-0809,AI,Self-paced,Employed,27
+LRN-0810,Web Dev,Weekday,Student,5
+LRN-0811,Cloud,Weekend,Student,12
+LRN-0812,AI,Self-paced,Job-seeking,3
+LRN-0813,Cloud,Weekend,Employed,6
+LRN-0814,AI,Weekday,,17
+LRN-0815,Cloud,Weekend,Employed,3
+LRN-0816,Web Dev,Self-paced,Student,15
+LRN-0817,Data Science,Weekday,Job-seeking,9
+LRN-0818,Data Science,Weekday,Job-seeking,14
+LRN-0819,Cloud,Self-paced,Job-seeking,13
+LRN-0820,Cloud,Self-paced,Student,22
+LRN-0821,Data Science,Weekend,Employed,12
+LRN-0822,Data Science,Self-paced,Job-seeking,20
+LRN-0823,AI,Weekend,Student,23
+LRN-0824,Web Dev,Self-paced,Student,24
+LRN-0825,AI,Weekend,Job-seeking,24
+LRN-0826,Cloud,Self-paced,Employed,16
+LRN-0827,Data Science,Self-paced,Employed,10
+LRN-0828,Data Science,Weekend,Job-seeking,6
+LRN-0829,Web Dev,Weekend,Job-seeking,8
+LRN-0830,AI,Self-paced,Employed,18
+LRN-0831,Data Science,Self-paced,Student,29
+LRN-0832,Cloud,Weekday,Student,25
+LRN-0833,AI,Self-paced,Employed,23
+LRN-0834,Data Science,Self-paced,Employed,12
+LRN-0835,AI,Self-paced,Job-seeking,26
+LRN-0836,Cloud,Self-paced,Job-seeking,3
+LRN-0837,Data Science,Weekend,Employed,22
+LRN-0838,Cloud,Weekend,Student,6
+LRN-0839,Data Science,Weekend,Job-seeking,18
+LRN-0840,AI,Self-paced,Student,30
+LRN-0841,Data Science,Weekday,Student,20
+LRN-0842,Web Dev,Weekend,Student,12
+LRN-0843,Data Science,Self-paced,Student,5
+LRN-0844,Web Dev,Self-paced,Student,12
+LRN-0845,AI,Self-paced,Student,7
+LRN-0846,Data Science,Weekday,Job-seeking,15
+LRN-0847,Web Dev,Weekday,Job-seeking,9
+LRN-0848,Web Dev,Self-paced,Employed,16
+LRN-0849,Cloud,Weekday,Student,22
+LRN-0850,AI,Weekday,Student,16
+LRN-0851,Data Science,Weekday,Job-seeking,10
+LRN-0852,Data Science,Weekday,Student,21
+LRN-0853,Web Dev,Weekday,Job-seeking,7
+LRN-0854,AI,Weekday,Job-seeking,30
+LRN-0855,AI,Weekday,Student,28
+LRN-0856,Web Dev,Self-paced,Job-seeking,13
+LRN-0857,Cloud,Self-paced,Job-seeking,22
+LRN-0858,Data Science,Weekend,Employed,15
+LRN-0859,Data Science,Weekend,Student,26
+LRN-0860,Cloud,Self-paced,Employed,25
+LRN-0861,Data Science,Weekday,Student,30
+LRN-0862,AI,Weekday,Employed,4
+LRN-0863,Cloud,Weekday,Job-seeking,3
+LRN-0864,Cloud,Self-paced,Student,5
+LRN-0865,Web Dev,Weekend,Job-seeking,13
+LRN-0866,AI,Weekend,Student,19
+LRN-0867,AI,Weekday,Employed,29
+LRN-0868,Cloud,Weekend,Employed,30
+LRN-0869,Cloud,Weekend,Employed,18
+LRN-0870,Cloud,Weekday,Student,7
+LRN-0871,Cloud,Self-paced,Job-seeking,28
+LRN-0872,Cloud,Self-paced,Job-seeking,27
+LRN-0873,Data Science,Weekday,Employed,28
+LRN-0874,Data Science,Weekend,Student,23
+LRN-0875,AI,Weekday,Job-seeking,22
+LRN-0876,Cloud,Weekend,Employed,25
+LRN-0877,Web Dev,Weekend,Student,12
+LRN-0878,Cloud,Weekend,Student,30
+LRN-0879,AI,Weekday,Student,5
+LRN-0880,Data Science,Weekend,Job-seeking,24
+LRN-0881,AI,Weekday,Student,3
+LRN-0882,Web Dev,Weekend,Student,11
+LRN-0883,AI,Weekend,Student,14
+LRN-0884,AI,Weekend,Job-seeking,8
+LRN-0885,Web Dev,Self-paced,Job-seeking,30
+LRN-0886,Data Science,Self-paced,Student,30
+LRN-0887,Cloud,Self-paced,Job-seeking,7
+LRN-0888,AI,Self-paced,Job-seeking,18
+LRN-0889,Cloud,Weekend,Job-seeking,14
+LRN-0890,AI,Weekend,Job-seeking,10
+LRN-0891,AI,Self-paced,Job-seeking,17
+LRN-0892,Data Science,Weekend,Job-seeking,28
+LRN-0893,Data Science,Self-paced,Employed,28
+LRN-0894,Cloud,Self-paced,Employed,28
+LRN-0895,AI,Self-paced,Employed,30
+LRN-0896,Cloud,Weekend,Employed,25
+LRN-0897,Cloud,Weekend,Job-seeking,5
+LRN-0898,Data Science,Weekday,Employed,7
+LRN-0899,Cloud,Weekend,Employed,29
+LRN-0900,Cloud,Self-paced,Student,12
+LRN-0901,Data Science,Weekend,Employed,21
+LRN-0902,Cloud,Weekday,Student,10
+LRN-0903,Data Science,Self-paced,Student,6
+LRN-0904,Data Science,Weekday,Employed,29
+LRN-0905,Data Science,Weekday,Job-seeking,4
+LRN-0906,Web Dev,Weekday,Employed,14
+LRN-0907,Cloud,Self-paced,Job-seeking,17
+LRN-0908,Data Science,Weekend,Employed,17
+LRN-0909,Data Science,Weekday,Employed,8
+LRN-0910,AI,Self-paced,Student,22
+LRN-0911,Cloud,Weekend,Job-seeking,23
+LRN-0912,AI,Self-paced,Student,26
+LRN-0913,Data Science,Weekend,Student,16
+LRN-0914,AI,Weekend,Employed,30
+LRN-0915,AI,Weekday,Student,16
+LRN-0916,AI,Weekend,Job-seeking,6
+LRN-0917,Cloud,Weekday,Job-seeking,21
+LRN-0918,Web Dev,Weekday,Employed,20
+LRN-0919,Data Science,Weekday,Employed,12
+LRN-0920,AI,Weekend,Job-seeking,26
+LRN-0921,Data Science,Self-paced,,5
+LRN-0922,Cloud,Weekend,Employed,8
+LRN-0923,Web Dev,Weekday,,17
+LRN-0924,AI,Weekday,Employed,9
+LRN-0925,Web Dev,Weekday,Student,4
+LRN-0926,Data Science,Weekday,Job-seeking,10
+LRN-0927,Cloud,Self-paced,Job-seeking,3
+LRN-0928,AI,Weekend,Employed,3
+LRN-0929,Cloud,Weekday,Employed,18
+LRN-0930,Web Dev,Self-paced,Job-seeking,15
+LRN-0931,Web Dev,Weekend,Student,29
+LRN-0932,Web Dev,Weekend,Job-seeking,19
+LRN-0933,AI,Weekday,Student,10
+LRN-0934,AI,Weekday,Employed,11
+LRN-0935,Web Dev,Weekend,Job-seeking,14
+LRN-0936,Data Science,Weekday,Job-seeking,12
+LRN-0937,Web Dev,Weekday,Job-seeking,28
+LRN-0938,AI,Weekday,Student,28
+LRN-0939,Web Dev,Weekday,Student,14
+LRN-0940,Web Dev,Weekend,Employed,7
+LRN-0941,AI,Weekend,,6
+LRN-0942,Data Science,Weekend,Employed,6
+LRN-0943,AI,Weekday,Job-seeking,17
+LRN-0944,Web Dev,Weekday,Job-seeking,15
+LRN-0945,Data Science,Weekday,Student,16
+LRN-0946,AI,Weekend,Student,11
+LRN-0947,Data Science,Self-paced,Employed,30
+LRN-0948,Cloud,Weekend,Job-seeking,11
+LRN-0949,Data Science,Weekday,Employed,23
+LRN-0950,Data Science,Weekend,Employed,6
+LRN-0951,Data Science,Self-paced,Job-seeking,28
+LRN-0952,Cloud,Weekend,,19
+LRN-0953,AI,Self-paced,,21
+LRN-0954,Cloud,Weekday,Student,8
+LRN-0955,Cloud,Weekday,Employed,13
+LRN-0956,Data Science,Weekday,Job-seeking,6
+LRN-0957,Data Science,Weekday,Job-seeking,26
+LRN-0958,AI,Self-paced,Employed,4
+LRN-0959,AI,Weekend,Student,12
+LRN-0960,Data Science,Self-paced,Student,17
+LRN-0961,Cloud,Weekend,,19
+LRN-0962,AI,Weekend,Student,4
+LRN-0963,Cloud,Weekend,Job-seeking,11
+LRN-0964,Data Science,Weekend,Job-seeking,10
+LRN-0965,AI,Self-paced,Employed,4
+LRN-0966,Web Dev,Weekend,Student,17
+LRN-0967,Data Science,Weekend,Employed,17
+LRN-0968,Data Science,Self-paced,Student,3
+LRN-0969,Web Dev,Weekday,Employed,23
+LRN-0970,Cloud,Self-paced,Employed,29
+LRN-0971,Web Dev,Weekday,Employed,6
+LRN-0972,AI,Weekday,Employed,26
+LRN-0973,Data Science,Weekend,Employed,4
+LRN-0974,AI,Weekend,Job-seeking,14
+LRN-0975,Cloud,Weekend,Student,26
+LRN-0976,AI,Weekend,Employed,7
+LRN-0977,Web Dev,Weekend,Employed,19
+LRN-0978,Web Dev,Self-paced,Employed,14
+LRN-0979,Web Dev,Self-paced,Job-seeking,25
+LRN-0980,Web Dev,Weekend,Employed,5
+LRN-0981,AI,Weekend,Employed,15
+LRN-0982,Web Dev,Self-paced,Job-seeking,19
+LRN-0983,Cloud,Self-paced,Employed,22
+LRN-0984,Data Science,Weekday,,11
+LRN-0985,AI,Self-paced,Student,7
+LRN-0986,Web Dev,Weekend,Job-seeking,13
+LRN-0987,Cloud,Weekend,Student,4
+LRN-0988,Web Dev,Self-paced,Employed,17
+LRN-0989,Data Science,Weekday,Employed,25
+LRN-0990,Cloud,Self-paced,Student,6
+LRN-0991,AI,Weekday,Student,30
+LRN-0992,Web Dev,Self-paced,Job-seeking,21
+LRN-0993,Cloud,Weekend,Job-seeking,5
+LRN-0994,Data Science,Self-paced,Job-seeking,17
+LRN-0995,Data Science,Weekday,Student,15
+LRN-0996,Web Dev,Self-paced,Employed,10
+LRN-0997,AI,Self-paced,Employed,22
+LRN-0998,Web Dev,Self-paced,Employed,17
+LRN-0999,Web Dev,Self-paced,Job-seeking,19
+LRN-1000,Web Dev,Self-paced,Job-seeking,23
+LRN-1001,AI,Self-paced,Job-seeking,14
+LRN-1002,Web Dev,Self-paced,Student,21
+LRN-1003,Data Science,Weekend,Employed,21
+LRN-1004,Cloud,Weekend,Job-seeking,18
+LRN-1005,Data Science,Weekend,Job-seeking,15
+LRN-1006,Data Science,Self-paced,Employed,13
+LRN-1007,Web Dev,Weekend,Job-seeking,26
+LRN-1008,Cloud,Weekend,Employed,13
+LRN-1009,Cloud,Weekday,Employed,24
+LRN-1010,Data Science,Self-paced,Job-seeking,24
+LRN-1011,Web Dev,Weekend,,19
+LRN-1012,Web Dev,Weekend,Student,17
+LRN-1013,Web Dev,Weekday,Employed,27
+LRN-1014,Data Science,Self-paced,Student,19
+LRN-1015,Data Science,Weekday,Student,11
+LRN-1016,Cloud,Weekend,Student,19
+LRN-1017,Data Science,Weekday,Job-seeking,20
+LRN-1018,Web Dev,Self-paced,Employed,23
+LRN-1019,Web Dev,Weekday,Employed,17
+LRN-1020,AI,Weekend,Employed,27
+LRN-1021,Data Science,Weekend,Employed,24
+LRN-1022,Web Dev,Weekend,Job-seeking,21
+LRN-1023,Web Dev,Weekday,Employed,22
+LRN-1024,Cloud,Weekday,Employed,12
+LRN-1025,Cloud,Weekday,Student,29
+LRN-1026,Data Science,Weekday,Student,5
+LRN-1027,Cloud,Self-paced,Student,3
+LRN-1028,AI,Weekday,Employed,10
+LRN-1029,Web Dev,Weekday,Employed,29
+LRN-1030,Cloud,Self-paced,Job-seeking,20
+LRN-1031,AI,Self-paced,Employed,13
+LRN-1032,AI,Weekend,Job-seeking,20
+LRN-1033,Cloud,Weekend,Employed,8
+LRN-1034,Data Science,Weekend,Student,5
+LRN-1035,Cloud,Weekend,Employed,22
+LRN-1036,Web Dev,Self-paced,Job-seeking,10
+LRN-1037,AI,Weekend,Job-seeking,21
+LRN-1038,Data Science,Weekend,Student,24
+LRN-1039,Data Science,Weekend,Employed,23
+LRN-1040,Data Science,Weekend,Employed,19
+LRN-1041,Web Dev,Weekday,Job-seeking,6
+LRN-1042,AI,Self-paced,Job-seeking,27
+LRN-1043,AI,Self-paced,Student,23
+LRN-1044,AI,Weekday,Student,19
+LRN-1045,Cloud,Self-paced,Job-seeking,8
+LRN-1046,Web Dev,Weekday,Job-seeking,3
+LRN-1047,Web Dev,Weekday,Student,9
+LRN-1048,Cloud,Weekday,Student,23
+LRN-1049,AI,Weekday,,3
+LRN-1050,Cloud,Weekend,Job-seeking,20
+LRN-1051,Data Science,Self-paced,Employed,16
+LRN-1052,Cloud,Self-paced,Job-seeking,13
+LRN-1053,Web Dev,Weekday,Student,26
+LRN-1054,AI,Self-paced,Student,3
+LRN-1055,Cloud,Weekend,Student,30
+LRN-1056,AI,Weekday,Employed,16
+LRN-1057,Data Science,Self-paced,,15
+LRN-1058,Web Dev,Self-paced,Student,12
+LRN-1059,Web Dev,Weekday,Job-seeking,30
+LRN-1060,Data Science,Self-paced,Job-seeking,28
+LRN-1061,Cloud,Weekday,Job-seeking,21
+LRN-1062,Web Dev,Weekend,Job-seeking,14
+LRN-1063,Web Dev,Self-paced,Employed,16
+LRN-1064,Data Science,Weekday,Employed,30
+LRN-1065,Cloud,Weekend,Employed,20
+LRN-1066,AI,Weekday,Student,28
+LRN-1067,AI,Weekend,Student,18
+LRN-1068,AI,Weekday,Student,21
+LRN-1069,AI,Self-paced,Employed,27
+LRN-1070,Data Science,Self-paced,Job-seeking,9
+LRN-1071,AI,Weekday,Job-seeking,4
+LRN-1072,Cloud,Self-paced,Student,30
+LRN-1073,Cloud,Weekday,Student,29
+LRN-1074,AI,Weekend,Employed,17
+LRN-1075,Data Science,Self-paced,Student,23
+LRN-1076,Cloud,Weekday,Job-seeking,15
+LRN-1077,AI,Weekend,Employed,5
+LRN-1078,AI,Self-paced,Job-seeking,20
+LRN-1079,AI,Weekday,Student,13
+LRN-1080,AI,Self-paced,Student,10
+LRN-1081,Cloud,Weekend,Job-seeking,12
+LRN-1082,Cloud,Self-paced,Student,12
+LRN-1083,Data Science,Weekend,Job-seeking,10
+LRN-1084,AI,Weekday,Student,17
+LRN-1085,AI,Self-paced,Student,27
+LRN-1086,Cloud,Self-paced,Student,17
+LRN-1087,AI,Self-paced,Job-seeking,7
+LRN-1088,Cloud,Weekend,Job-seeking,3
+LRN-1089,Data Science,Self-paced,Student,15
+LRN-1090,AI,Self-paced,Job-seeking,10
+LRN-1091,Web Dev,Weekday,Job-seeking,15
+LRN-1092,Cloud,Weekday,Job-seeking,29
+LRN-1093,AI,Weekday,Employed,7
+LRN-1094,Web Dev,Weekend,Student,22
+LRN-1095,Web Dev,Weekday,Employed,11
+LRN-1096,Web Dev,Weekend,Job-seeking,23
+LRN-1097,Web Dev,Weekday,Student,12
+LRN-1098,AI,Weekend,Job-seeking,29
+LRN-1099,Data Science,Weekend,Employed,30
+LRN-1100,AI,Weekend,Employed,8
+LRN-1101,Cloud,Weekend,Employed,6
+LRN-1102,Web Dev,Self-paced,Employed,21
+LRN-1103,Web Dev,Weekend,Employed,6
+LRN-1104,AI,Self-paced,Job-seeking,26
+LRN-1105,Cloud,Self-paced,Student,6
+LRN-1106,AI,Weekend,Employed,13
+LRN-1107,Data Science,Weekend,Student,28
+LRN-1108,AI,Self-paced,Student,8
+LRN-1109,AI,Weekend,Student,19
+LRN-1110,AI,Weekend,Job-seeking,10
+LRN-1111,AI,Weekend,Employed,29
+LRN-1112,AI,Weekday,Employed,18
+LRN-1113,AI,Weekday,Job-seeking,27
+LRN-1114,Cloud,Weekday,Job-seeking,23
+LRN-1115,AI,Weekday,Employed,20
+LRN-1116,AI,Self-paced,Employed,4
+LRN-1117,Data Science,Weekend,Job-seeking,17
+LRN-1118,Web Dev,Weekday,Student,5
+LRN-1119,Web Dev,Weekday,Student,29
+LRN-1120,Cloud,Weekday,Student,30
+LRN-1121,Cloud,Weekday,Employed,30
+LRN-1122,AI,Weekday,Student,5
+LRN-1123,Data Science,Weekday,Job-seeking,8
+LRN-1124,Web Dev,Weekday,Job-seeking,23
+LRN-1125,AI,Weekday,Job-seeking,21
+LRN-1126,Web Dev,Weekend,Employed,12
+LRN-1127,AI,Weekday,Job-seeking,17
+LRN-1128,Data Science,Self-paced,Student,5
+LRN-1129,Web Dev,Weekend,Student,23
+LRN-1130,Cloud,Weekend,Employed,7
+LRN-1131,Cloud,Weekend,Job-seeking,10
+LRN-1132,Web Dev,Weekday,Student,22
+LRN-1133,Web Dev,Weekday,Student,14
+LRN-1134,Web Dev,Self-paced,Student,11
+LRN-1135,AI,Self-paced,Student,15
+LRN-1136,AI,Weekday,Student,28
+LRN-1137,Data Science,Self-paced,Student,28
+LRN-1138,Web Dev,Weekday,Employed,6
+LRN-1139,Cloud,Weekday,Employed,20
+LRN-1140,Data Science,Weekend,Employed,23
+LRN-1141,Cloud,Weekend,Job-seeking,23
+LRN-1142,Web Dev,Weekend,Employed,16
+LRN-1143,Data Science,Self-paced,Job-seeking,4
+LRN-1144,Web Dev,Weekend,Job-seeking,29
+LRN-1145,Cloud,Weekday,Student,26
+LRN-1146,Web Dev,Weekday,Employed,22
+LRN-1147,Data Science,Weekday,Job-seeking,7
+LRN-1148,Cloud,Self-paced,Student,18
+LRN-1149,Cloud,Weekday,Student,8
+LRN-1150,Data Science,Self-paced,Student,25
+LRN-1151,Data Science,Weekend,Job-seeking,20
+LRN-1152,Cloud,Self-paced,Student,13
+LRN-1153,Web Dev,Weekday,,27
+LRN-1154,Web Dev,Self-paced,Student,25
+LRN-1155,Data Science,Weekday,Student,10
+LRN-1156,Web Dev,Weekend,Student,8
+LRN-1157,Data Science,Weekday,Job-seeking,10
+LRN-1158,Cloud,Weekend,Student,11
+LRN-1159,Web Dev,Weekend,Job-seeking,11
+LRN-1160,Web Dev,Weekday,Student,8
+LRN-1161,Web Dev,Self-paced,Employed,6
+LRN-1162,AI,Weekend,Student,3
+LRN-1163,AI,Weekend,Student,7
+LRN-1164,Data Science,Weekend,Employed,18
+LRN-1165,Web Dev,Self-paced,Job-seeking,16
+LRN-1166,Data Science,Weekend,,14
+LRN-1167,Data Science,Self-paced,Job-seeking,12
+LRN-1168,Data Science,Weekend,Student,6
+LRN-1169,Cloud,Self-paced,Student,11
+LRN-1170,Web Dev,Weekday,Job-seeking,15
+LRN-1171,Web Dev,Weekday,Student,15
+LRN-1172,Web Dev,Self-paced,Job-seeking,21
+LRN-1173,Data Science,Self-paced,Job-seeking,12
+LRN-1174,Cloud,Weekday,,17
+LRN-1175,Web Dev,Self-paced,,26
+LRN-1176,Cloud,Weekday,Student,14
+LRN-1177,Web Dev,Weekday,Student,14
+LRN-1178,Cloud,Weekday,Job-seeking,4
+LRN-1179,AI,Weekday,Employed,18
+LRN-1180,Data Science,Weekday,Employed,9
+LRN-1181,Cloud,Self-paced,Student,27
+LRN-1182,Data Science,Self-paced,Student,4
+LRN-1183,Data Science,Weekend,Job-seeking,4
+LRN-1184,AI,Weekday,Job-seeking,4
+LRN-1185,Web Dev,Weekend,Student,25
+LRN-1186,Cloud,Weekend,Job-seeking,19
+LRN-1187,AI,Weekday,Employed,17
+LRN-1188,Web Dev,Weekend,Employed,30
+LRN-1189,Web Dev,Weekend,Employed,18
+LRN-1190,Web Dev,Self-paced,Student,4
+LRN-1191,AI,Self-paced,Student,6
+LRN-1192,Cloud,Weekend,Job-seeking,4
+LRN-1193,AI,Weekday,Student,14
+LRN-1194,Cloud,Self-paced,Employed,12
+LRN-1195,Cloud,Self-paced,Employed,10
+LRN-1196,Web Dev,Weekend,Job-seeking,16
+LRN-1197,AI,Self-paced,Student,24
+LRN-1198,Cloud,Self-paced,Student,23
+LRN-1199,Data Science,Weekday,Student,13
+LRN-1200,Data Science,Weekend,Job-seeking,30
+LRN-1201,Data Science,Weekend,Job-seeking,10
+LRN-1202,Data Science,Self-paced,Job-seeking,11
+LRN-1203,Web Dev,Weekend,Employed,24
+LRN-1204,Data Science,Self-paced,Job-seeking,26
+LRN-1205,Data Science,Self-paced,Job-seeking,11
+LRN-1206,Cloud,Weekday,Employed,17
+LRN-1207,Web Dev,Self-paced,Job-seeking,24
+LRN-1208,Data Science,Weekend,Employed,23
+LRN-1209,Web Dev,Self-paced,Employed,7
+LRN-1210,Data Science,Weekday,Student,14
+LRN-1211,Data Science,Weekend,Student,9
+LRN-1212,Web Dev,Weekday,Student,13
+LRN-1213,AI,Weekday,Employed,27
+LRN-1214,Data Science,Weekend,Student,26
+LRN-1215,Cloud,Weekday,Student,17
+LRN-1216,Cloud,Weekend,Job-seeking,5
+LRN-1217,AI,Weekend,Student,26
+LRN-1218,AI,Weekday,Student,26
+LRN-1219,Cloud,Self-paced,Employed,3
+LRN-1220,Web Dev,Weekday,Job-seeking,7
+LRN-1221,AI,Weekend,Student,20
+LRN-1222,Data Science,Weekday,Employed,18
+LRN-1223,Data Science,Weekday,Student,5
+LRN-1224,Cloud,Weekend,Employed,22
+LRN-1225,Data Science,Self-paced,Student,3
+LRN-1226,AI,Self-paced,Job-seeking,14
+LRN-1227,Data Science,Self-paced,Student,14
+LRN-1228,Cloud,Weekday,Job-seeking,9
+LRN-1229,Cloud,Weekday,Student,14
+LRN-1230,AI,Weekday,Employed,30
+LRN-1231,Web Dev,Self-paced,Student,8
+LRN-1232,Cloud,Self-paced,Student,12
+LRN-1233,Data Science,Weekend,Student,24
+LRN-1234,Data Science,Weekday,Employed,30
+LRN-1235,Data Science,Weekday,Employed,6
+LRN-1236,Data Science,Weekday,Job-seeking,30
+LRN-1237,Data Science,Self-paced,Student,26
+LRN-1238,Cloud,Weekend,Student,25
+LRN-1239,Cloud,Weekend,Employed,29
+LRN-1240,Data Science,Weekend,Employed,24
+LRN-1241,Cloud,Self-paced,Student,17
+LRN-1242,Web Dev,Weekend,Job-seeking,8
+LRN-1243,AI,Weekday,Job-seeking,14
+LRN-1244,Data Science,Weekday,Student,4
+LRN-1245,Web Dev,Weekday,Job-seeking,8
+LRN-1246,Web Dev,Weekend,Employed,12
+LRN-1247,Web Dev,Weekday,Employed,19
+LRN-1248,Web Dev,Weekday,Employed,25
+LRN-1249,Web Dev,Weekend,Job-seeking,26
+LRN-1250,Web Dev,Weekend,Employed,18
+LRN-1251,Web Dev,Weekend,,16
+LRN-1252,Data Science,Self-paced,Job-seeking,7
+LRN-1253,Data Science,Weekday,Employed,4
+LRN-1254,Cloud,Weekend,Employed,30
+LRN-1255,Web Dev,Self-paced,Student,23
+LRN-1256,Cloud,Weekend,Student,22
+LRN-1257,Web Dev,Weekday,Job-seeking,18
+LRN-1258,Data Science,Weekend,Employed,8
+LRN-1259,AI,Self-paced,Employed,5
+LRN-1260,Web Dev,Weekend,Employed,10
+LRN-1261,Cloud,Weekday,Student,18
+LRN-1262,Cloud,Weekend,Student,29
+LRN-1263,Cloud,Self-paced,Job-seeking,6
+LRN-1264,Web Dev,Weekend,Job-seeking,11
+LRN-1265,Data Science,Weekday,Student,24
+LRN-1266,AI,Weekend,Student,6
+LRN-1267,Cloud,Self-paced,Student,14
+LRN-1268,Data Science,Weekend,Job-seeking,6
+LRN-1269,Web Dev,Self-paced,Student,5
+LRN-1270,AI,Weekday,Job-seeking,30
+LRN-1271,Web Dev,Self-paced,Job-seeking,27
+LRN-1272,AI,Self-paced,Job-seeking,28
+LRN-1273,Data Science,Weekend,Employed,21
+LRN-1274,AI,Weekday,,30
+LRN-1275,Data Science,Self-paced,Job-seeking,27
+LRN-1276,AI,Self-paced,Job-seeking,9
+LRN-1277,AI,Weekend,Employed,26
+LRN-1278,Cloud,Weekday,Employed,19
+LRN-1279,Cloud,Self-paced,Job-seeking,17
+LRN-1280,Cloud,Weekday,Student,21
+LRN-1281,Cloud,Weekend,Student,21
+LRN-1282,Cloud,Weekday,Student,25
+LRN-1283,Data Science,Weekend,Job-seeking,7
+LRN-1284,AI,Self-paced,Employed,7
+LRN-1285,Web Dev,Self-paced,Student,11
+LRN-1286,AI,Weekday,Employed,7
+LRN-1287,Data Science,Weekend,Job-seeking,10
+LRN-1288,Data Science,Weekday,Student,16
+LRN-1289,AI,Weekend,Student,3
+LRN-1290,Cloud,Weekend,Job-seeking,22
+LRN-1291,Data Science,Weekend,Student,18
+LRN-1292,Data Science,Weekday,Employed,14
+LRN-1293,Cloud,Self-paced,Job-seeking,22
+LRN-1294,Cloud,Self-paced,Student,29
+LRN-1295,AI,Weekday,Job-seeking,23
+LRN-1296,Web Dev,Weekend,Employed,6
+LRN-1297,Cloud,Self-paced,Student,5
+LRN-1298,Data Science,Weekday,,21
+LRN-1299,Cloud,Weekday,,4
+LRN-1300,Cloud,Weekend,Employed,26
+LRN-1301,Web Dev,Weekend,Job-seeking,25
+LRN-1302,Web Dev,Weekend,Employed,25
+LRN-1303,Data Science,Weekend,Employed,18
+LRN-1304,Cloud,Weekend,Employed,24
+LRN-1305,AI,Self-paced,Student,20
+LRN-1306,Data Science,Self-paced,Employed,25
+LRN-1307,Cloud,Self-paced,Student,24
+LRN-1308,Web Dev,Weekend,,9
+LRN-1309,Web Dev,Weekend,Job-seeking,26
+LRN-1310,Web Dev,Weekday,Job-seeking,10
+LRN-1311,Web Dev,Weekend,Student,22
+LRN-1312,AI,Self-paced,Student,18
+LRN-1313,AI,Weekday,Employed,20
+LRN-1314,Web Dev,Weekday,Employed,19
+LRN-1315,Web Dev,Weekend,Student,27
+LRN-1316,Data Science,Weekend,Job-seeking,27
+LRN-1317,Web Dev,Weekday,Student,11
+LRN-1318,AI,Self-paced,Employed,29
+LRN-1319,Cloud,Self-paced,Student,10
+LRN-1320,Data Science,Weekday,Student,15
+LRN-1321,Web Dev,Weekend,Student,30
+LRN-1322,Cloud,Weekend,Student,3
+LRN-1323,AI,Weekend,Student,20
+LRN-1324,Data Science,Weekend,Employed,6
+LRN-1325,AI,Weekend,Student,8
+LRN-1326,Web Dev,Weekend,Job-seeking,9
+LRN-1327,AI,Weekday,Employed,26
+LRN-1328,Data Science,Self-paced,Job-seeking,15
+LRN-1329,Cloud,Self-paced,Employed,10
+LRN-1330,Web Dev,Weekday,Student,11
+LRN-1331,Data Science,Self-paced,Student,12
+LRN-1332,Data Science,Weekday,Student,24
+LRN-1333,Cloud,Self-paced,Student,23
+LRN-1334,AI,Self-paced,,22
+LRN-1335,AI,Weekday,Student,15
+LRN-1336,AI,Self-paced,Student,19
+LRN-1337,AI,Weekend,Student,7
+LRN-1338,Cloud,Self-paced,Job-seeking,26
+LRN-1339,Web Dev,Weekend,,25
+LRN-1340,AI,Self-paced,Job-seeking,5
+LRN-1341,Cloud,Self-paced,Job-seeking,30
+LRN-1342,Data Science,Weekend,Employed,8
+LRN-1343,Web Dev,Weekday,Employed,29
+LRN-1344,AI,Weekday,Student,22
+LRN-1345,Data Science,Weekend,Employed,12
+LRN-1346,Web Dev,Weekday,Student,29
+LRN-1347,Data Science,Weekday,Job-seeking,25
+LRN-1348,AI,Self-paced,Student,20
+LRN-1349,Web Dev,Weekend,Employed,6
+LRN-1350,Cloud,Self-paced,Employed,3
+LRN-1351,Cloud,Self-paced,Student,3
+LRN-1352,Web Dev,Weekend,Student,4
+LRN-1353,Cloud,Self-paced,Student,8
+LRN-1354,Cloud,Weekend,Employed,25
+LRN-1355,AI,Weekday,Student,11
+LRN-1356,Data Science,Weekday,Student,24
+LRN-1357,Data Science,Weekend,Student,4
+LRN-1358,Cloud,Weekend,Job-seeking,8
+LRN-1359,Data Science,Weekend,Employed,16
+LRN-1360,AI,Weekend,Job-seeking,14
+LRN-1361,Web Dev,Weekday,Job-seeking,23
+LRN-1362,Web Dev,Weekend,Employed,29
+LRN-1363,Data Science,Self-paced,Employed,21
+LRN-1364,AI,Weekday,Job-seeking,19
+LRN-1365,Web Dev,Self-paced,,8
+LRN-1366,Cloud,Weekday,Student,17
+LRN-1367,Data Science,Weekday,Employed,5
+LRN-1368,Data Science,Self-paced,Employed,20
+LRN-1369,Data Science,Self-paced,Student,3
+LRN-1370,AI,Weekend,Job-seeking,15
+LRN-1371,Web Dev,Self-paced,Student,30
+LRN-1372,Cloud,Self-paced,Student,16
+LRN-1373,Cloud,Self-paced,Student,14
+LRN-1374,Data Science,Weekday,Employed,20
+LRN-1375,AI,Weekend,Employed,21
+LRN-1376,Data Science,Weekday,Employed,14
+LRN-1377,Data Science,Weekday,Employed,27
+LRN-1378,Cloud,Weekday,Student,3
+LRN-1379,Web Dev,Weekend,Job-seeking,26
+LRN-1380,Web Dev,Weekend,Employed,9
+LRN-1381,Web Dev,Weekend,Student,23
+LRN-1382,Data Science,Self-paced,Employed,17
+LRN-1383,Data Science,Weekday,Job-seeking,26
+LRN-1384,AI,Weekday,,15
+LRN-1385,Web Dev,Weekend,Job-seeking,6
+LRN-1386,AI,Weekend,Job-seeking,8
+LRN-1387,AI,Weekend,Job-seeking,20
+LRN-1388,AI,Weekend,Employed,18
+LRN-1389,Data Science,Self-paced,Employed,24
+LRN-1390,Web Dev,Weekday,Student,27
+LRN-1391,Data Science,Weekday,Job-seeking,5
+LRN-1392,Web Dev,Weekend,Job-seeking,15
+LRN-1393,Data Science,Weekend,Job-seeking,16
+LRN-1394,AI,Weekday,Job-seeking,12
+LRN-1395,Web Dev,Weekend,Student,30
+LRN-1396,Web Dev,Weekend,Job-seeking,10
+LRN-1397,AI,Weekday,Employed,15
+LRN-1398,AI,Weekday,Job-seeking,26
+LRN-1399,Data Science,Weekday,Job-seeking,18
+LRN-1400,Web Dev,Weekend,Employed,3
+LRN-1401,Data Science,Weekday,Employed,21
+LRN-1402,AI,Weekend,Employed,7
+LRN-1403,Cloud,Weekend,Employed,20
+LRN-1404,Data Science,Self-paced,Student,13
+LRN-1405,Cloud,Self-paced,Job-seeking,23
+LRN-1406,Cloud,Weekday,Student,29
+LRN-1407,Web Dev,Weekday,Student,24
+LRN-1408,Data Science,Weekend,Job-seeking,26
+LRN-1409,Cloud,Weekday,Job-seeking,8
+LRN-1410,Cloud,Weekend,Job-seeking,30
+LRN-1411,Data Science,Weekday,Job-seeking,12
+LRN-1412,AI,Weekend,,20
+LRN-1413,Web Dev,Weekday,Job-seeking,12
+LRN-1414,Data Science,Weekend,Job-seeking,16
+LRN-1415,Cloud,Weekday,Student,12
+LRN-1416,Web Dev,Weekend,Job-seeking,19
+LRN-1417,Cloud,Weekend,Job-seeking,26
+LRN-1418,Web Dev,Self-paced,Job-seeking,22
+LRN-1419,Data Science,Self-paced,Job-seeking,30
+LRN-1420,Web Dev,Weekend,Job-seeking,11
+LRN-1421,Data Science,Self-paced,,10
+LRN-1422,Web Dev,Self-paced,Student,8
+LRN-1423,Cloud,Weekend,,27
+LRN-1424,Data Science,Weekend,Student,23
+LRN-1425,AI,Weekday,Employed,23
+LRN-1426,AI,Self-paced,Student,28
+LRN-1427,Data Science,Weekend,Employed,25
+LRN-1428,AI,Weekday,Job-seeking,4
+LRN-1429,Web Dev,Weekend,Employed,19
+LRN-1430,AI,Self-paced,Employed,24
+LRN-1431,Cloud,Weekend,Job-seeking,30
+LRN-1432,Data Science,Self-paced,Job-seeking,29
+LRN-1433,Web Dev,Weekend,Student,20
+LRN-1434,Data Science,Weekend,Employed,7
+LRN-1435,Web Dev,Weekday,Student,20
+LRN-1436,AI,Weekday,Employed,25
+LRN-1437,Data Science,Weekend,Student,26
+LRN-1438,Cloud,Self-paced,Job-seeking,29
+LRN-1439,AI,Weekend,Student,27
+LRN-1440,Cloud,Self-paced,,27
+LRN-1441,Cloud,Self-paced,Employed,18
+LRN-1442,Data Science,Weekday,Employed,11
+LRN-1443,Cloud,Self-paced,Job-seeking,9
+LRN-1444,AI,Weekday,Job-seeking,5
+LRN-1445,Web Dev,Weekday,Employed,27
+LRN-1446,AI,Self-paced,Job-seeking,29
+LRN-1447,Cloud,Weekend,Job-seeking,26
+LRN-1448,Web Dev,Weekend,Employed,12
+LRN-1449,AI,Weekday,Employed,21
+LRN-1450,Cloud,Weekday,Employed,18
+LRN-1451,Web Dev,Self-paced,,27
+LRN-1452,AI,Self-paced,Student,16
+LRN-1453,Cloud,Weekend,Job-seeking,4
+LRN-1454,AI,Weekend,Job-seeking,15
+LRN-1455,Web Dev,Weekend,Job-seeking,6
+LRN-1456,Data Science,Self-paced,Student,26
+LRN-1457,Web Dev,Weekend,Student,27
+LRN-1458,Data Science,Weekday,Employed,28
+LRN-1459,Data Science,Weekday,Employed,6
+LRN-1460,Data Science,Self-paced,Student,10
+LRN-1461,AI,Weekend,Job-seeking,17
+LRN-1462,Cloud,Weekend,Employed,17
+LRN-1463,AI,Weekend,Employed,23
+LRN-1464,Data Science,Self-paced,Job-seeking,24
+LRN-1465,Cloud,Weekend,Student,28
+LRN-1466,Web Dev,Weekday,Student,22
+LRN-1467,AI,Self-paced,Employed,13
+LRN-1468,Cloud,Weekday,Employed,22
+LRN-1469,AI,Weekend,Job-seeking,18
+LRN-1470,AI,Weekend,Employed,22
+LRN-1471,Web Dev,Self-paced,Employed,22
+LRN-1472,Data Science,Weekend,Job-seeking,8
+LRN-1473,AI,Weekend,Employed,11
+LRN-1474,Cloud,Self-paced,Student,4
+LRN-1475,Data Science,Weekend,Employed,3
+LRN-1476,Cloud,Weekday,Job-seeking,13
+LRN-1477,Web Dev,Weekend,Job-seeking,22
+LRN-1478,Data Science,Self-paced,Student,7
+LRN-1479,AI,Weekday,Student,20
+LRN-1480,Web Dev,Weekend,Job-seeking,30
+LRN-1481,Web Dev,Weekday,Student,4
+LRN-1482,AI,Weekday,Job-seeking,11
+LRN-1483,AI,Weekend,Student,9
+LRN-1484,Data Science,Self-paced,Job-seeking,9
+LRN-1485,AI,Self-paced,Job-seeking,19
+LRN-1486,AI,Weekday,Job-seeking,8
+LRN-1487,Cloud,Weekday,Student,25
+LRN-1488,AI,Weekend,Job-seeking,28
+LRN-1489,Data Science,Weekend,Employed,9
+LRN-1490,Cloud,Weekday,Employed,6
+LRN-1491,Data Science,Self-paced,Employed,28
+LRN-1492,Data Science,Self-paced,Student,19
+LRN-1493,AI,Weekday,Student,25
+LRN-1494,Web Dev,Self-paced,Student,18
+LRN-1495,Cloud,Weekend,Job-seeking,14
+LRN-1496,Web Dev,Weekend,Job-seeking,27
+LRN-1497,Data Science,Weekend,Job-seeking,8
+LRN-1498,Cloud,Weekend,Student,5
+LRN-1499,AI,Self-paced,Job-seeking,27
+LRN-1500,Cloud,Weekday,Employed,27
+LRN-1501,Web Dev,Weekend,Student,7
+LRN-1502,Cloud,Self-paced,Job-seeking,22
+LRN-1503,Data Science,Self-paced,Student,16
+LRN-1504,Web Dev,Weekday,Student,28
+LRN-1505,Cloud,Self-paced,Job-seeking,16
+LRN-1506,Web Dev,Weekend,Student,12
+LRN-1507,Web Dev,Weekday,,13
+LRN-1508,Web Dev,Weekend,Student,7
+LRN-1509,AI,Weekend,Job-seeking,22
+LRN-1510,Cloud,Weekend,Job-seeking,17
+LRN-1511,Data Science,Self-paced,Job-seeking,16
+LRN-1512,AI,Self-paced,Job-seeking,21
+LRN-1513,Web Dev,Self-paced,Job-seeking,23
+LRN-1514,Cloud,Self-paced,Job-seeking,16
+LRN-1515,Cloud,Self-paced,Job-seeking,4
+LRN-1516,AI,Self-paced,Job-seeking,22
+LRN-1517,Web Dev,Self-paced,Employed,16
+LRN-1518,AI,Self-paced,Employed,18
+LRN-1519,Data Science,Self-paced,Student,8
+LRN-1520,Data Science,Self-paced,Job-seeking,14
+LRN-1521,Cloud,Self-paced,Job-seeking,13
+LRN-1522,AI,Weekday,Job-seeking,10
+LRN-1523,Cloud,Weekend,Student,27
+LRN-1524,Web Dev,Weekday,Student,28
+LRN-1525,Cloud,Weekday,Student,25
+LRN-1526,Data Science,Self-paced,Job-seeking,19
+LRN-1527,Data Science,Weekday,,13
+LRN-1528,AI,Weekday,Employed,15
+LRN-1529,Web Dev,Weekday,Job-seeking,6
+LRN-1530,AI,Weekend,Employed,21
+LRN-1531,Web Dev,Self-paced,Student,17
+LRN-1532,Cloud,Self-paced,Employed,10
+LRN-1533,AI,Self-paced,Student,3
+LRN-1534,Web Dev,Self-paced,Student,6
+LRN-1535,Web Dev,Self-paced,,21
+LRN-1536,Web Dev,Weekday,Student,8
+LRN-1537,Data Science,Weekday,Employed,28
+LRN-1538,AI,Weekend,Job-seeking,16
+LRN-1539,Data Science,Self-paced,Student,5
+LRN-1540,AI,Self-paced,,25
+LRN-1541,AI,Weekday,Student,22
+LRN-1542,Data Science,Weekday,Employed,13
+LRN-1543,AI,Self-paced,Student,24
+LRN-1544,Cloud,Weekend,Employed,12
+LRN-1545,Web Dev,Self-paced,Job-seeking,20
+LRN-1546,Cloud,Self-paced,Job-seeking,21
+LRN-1547,Cloud,Self-paced,Employed,7
+LRN-1548,Data Science,Self-paced,Job-seeking,21
+LRN-1549,AI,Self-paced,Student,26
+LRN-1550,Cloud,Weekday,Employed,13
+LRN-1551,Web Dev,Self-paced,Employed,4
+LRN-1552,Cloud,Self-paced,Job-seeking,13
+LRN-1553,Cloud,Weekday,Job-seeking,17
+LRN-1554,Cloud,Self-paced,Job-seeking,3
+LRN-1555,Data Science,Weekday,Student,15
+LRN-1556,Cloud,Self-paced,Employed,3
+LRN-1557,Cloud,Weekday,Student,4
+LRN-1558,Web Dev,Self-paced,Employed,12
+LRN-1559,Web Dev,Self-paced,Student,5
+LRN-1560,Data Science,Weekend,Employed,30
+LRN-1561,Data Science,Weekday,Job-seeking,20
+LRN-1562,Cloud,Weekend,Employed,7
+LRN-1563,Web Dev,Self-paced,Employed,17
+LRN-1564,Cloud,Weekend,Job-seeking,5
+LRN-1565,Data Science,Weekday,Student,13
+LRN-1566,AI,Weekday,Employed,21
+LRN-1567,AI,Self-paced,Employed,17
+LRN-1568,AI,Weekday,Employed,13
+LRN-1569,Cloud,Weekend,Job-seeking,23
+LRN-1570,Data Science,Weekday,Employed,4
+LRN-1571,Data Science,Weekend,Job-seeking,18
+LRN-1572,Data Science,Self-paced,Employed,18
+LRN-1573,Data Science,Weekend,Job-seeking,3
+LRN-1574,Data Science,Self-paced,Employed,18
+LRN-1575,Web Dev,Weekend,Job-seeking,23
+LRN-1576,Web Dev,Weekday,Job-seeking,28
+LRN-1577,Cloud,Self-paced,Employed,4
+LRN-1578,Cloud,Self-paced,Job-seeking,27
+LRN-1579,AI,Self-paced,Student,28
+LRN-1580,Cloud,Weekday,Employed,27
+LRN-1581,Cloud,Self-paced,Employed,3
+LRN-1582,AI,Weekday,Student,22
+LRN-1583,Data Science,Weekday,Employed,25
+LRN-1584,AI,Weekday,Student,11
+LRN-1585,Data Science,Self-paced,Employed,23
+LRN-1586,Cloud,Weekday,Job-seeking,15
+LRN-1587,AI,Self-paced,Employed,17
+LRN-1588,Web Dev,Self-paced,Job-seeking,18
+LRN-1589,AI,Weekend,Employed,7
+LRN-1590,AI,Weekend,Student,9
+LRN-1591,Cloud,Weekend,Employed,27
+LRN-1592,Web Dev,Weekday,Student,26
+LRN-1593,Web Dev,Self-paced,Job-seeking,20
+LRN-1594,AI,Weekday,Employed,8
+LRN-1595,AI,Self-paced,Employed,8
+LRN-1596,Data Science,Self-paced,Student,8
+LRN-1597,Cloud,Weekend,Student,4
+LRN-1598,AI,Weekend,Employed,10
+LRN-1599,Cloud,Weekday,Employed,11
+LRN-1600,Cloud,Weekday,Student,27
+LRN-1601,Cloud,Self-paced,Job-seeking,10
+LRN-1602,Web Dev,Weekday,Student,29
+LRN-1603,Data Science,Weekend,Student,20
+LRN-1604,AI,Self-paced,Student,13
+LRN-1605,Data Science,Weekend,Job-seeking,26
+LRN-1606,AI,Weekend,Student,22
+LRN-1607,Cloud,Weekday,Student,17
+LRN-1608,Data Science,Weekend,Employed,14
+LRN-1609,Web Dev,Weekday,Job-seeking,11
+LRN-1610,Web Dev,Self-paced,Job-seeking,25
+LRN-1611,Web Dev,Weekday,Student,5
+LRN-1612,Web Dev,Self-paced,Student,26
+LRN-1613,Cloud,Weekend,Job-seeking,23
+LRN-1614,Data Science,Weekend,Job-seeking,21
+LRN-1615,Data Science,Weekend,Student,24
+LRN-1616,AI,Weekend,Student,30
+LRN-1617,Web Dev,Weekend,Employed,20
+LRN-1618,AI,Weekend,Student,24
+LRN-1619,AI,Self-paced,Job-seeking,21
+LRN-1620,AI,Self-paced,Employed,18
+LRN-1621,AI,Weekend,Employed,27
+LRN-1622,Data Science,Weekend,Student,26
+LRN-1623,AI,Weekend,Student,14
+LRN-1624,Cloud,Weekend,,16
+LRN-1625,Web Dev,Weekend,Employed,21
+LRN-1626,AI,Weekend,Employed,9
+LRN-1627,Web Dev,Weekday,Employed,22
+LRN-1628,Data Science,Self-paced,Employed,8
+LRN-1629,Cloud,Self-paced,Employed,26
+LRN-1630,Cloud,Weekday,Job-seeking,8
+LRN-1631,Web Dev,Self-paced,Employed,6
+LRN-1632,Web Dev,Weekday,Student,8
+LRN-1633,Web Dev,Weekend,Job-seeking,18
+LRN-1634,Web Dev,Self-paced,Student,19
+LRN-1635,Web Dev,Weekend,Job-seeking,29
+LRN-1636,Cloud,Self-paced,Employed,27
+LRN-1637,Data Science,Weekend,Student,27
+LRN-1638,Cloud,Weekend,Employed,26
+LRN-1639,Cloud,Self-paced,Employed,9
+LRN-1640,Cloud,Weekend,Job-seeking,10
+LRN-1641,Web Dev,Weekday,Employed,10
+LRN-1642,AI,Weekend,,16
+LRN-1643,AI,Self-paced,Job-seeking,10
+LRN-1644,Cloud,Weekday,Student,3
+LRN-1645,AI,Weekday,Employed,17
+LRN-1646,Data Science,Self-paced,Employed,8
+LRN-1647,Web Dev,Self-paced,Job-seeking,8
+LRN-1648,AI,Weekend,Student,9
+LRN-1649,Web Dev,Weekend,Employed,12
+LRN-1650,Cloud,Self-paced,Student,10
+LRN-1651,Data Science,Weekend,Employed,26
+LRN-1652,Data Science,Self-paced,Job-seeking,22
+LRN-1653,Data Science,Self-paced,Student,18
+LRN-1654,Data Science,Weekend,Employed,26
+LRN-1655,Web Dev,Weekend,Student,29
+LRN-1656,Web Dev,Weekend,Employed,8
+LRN-1657,Web Dev,Self-paced,Student,27
+LRN-1658,Web Dev,Weekend,Student,7
+LRN-1659,Data Science,Weekend,Student,9
+LRN-1660,Cloud,Self-paced,Employed,6
+LRN-1661,AI,Weekend,Employed,15
+LRN-1662,Data Science,Self-paced,Job-seeking,7
+LRN-1663,AI,Weekday,Student,24
+LRN-1664,Web Dev,Weekend,Student,10
+LRN-1665,AI,Self-paced,Student,20
+LRN-1666,Web Dev,Weekend,Employed,4
+LRN-1667,Data Science,Weekend,Employed,11
+LRN-1668,Data Science,Weekday,Employed,7
+LRN-1669,Web Dev,Self-paced,Job-seeking,20
+LRN-1670,Data Science,Weekday,Employed,30
+LRN-1671,Web Dev,Weekend,Employed,29
+LRN-1672,Data Science,Self-paced,Job-seeking,27
+LRN-1673,Web Dev,Weekday,Job-seeking,27
+LRN-1674,Cloud,Self-paced,Student,24
+LRN-1675,Cloud,Self-paced,Student,6
+LRN-1676,AI,Weekend,Student,12
+LRN-1677,AI,Weekend,Employed,16
+LRN-1678,Cloud,Weekend,Job-seeking,9
+LRN-1679,Cloud,Weekend,Job-seeking,14
+LRN-1680,AI,Weekday,Job-seeking,29
+LRN-1681,Web Dev,Weekend,Student,14
+LRN-1682,Cloud,Self-paced,Student,6
+LRN-1683,Web Dev,Weekend,Employed,29
+LRN-1684,Data Science,Self-paced,Student,5
+LRN-1685,Cloud,Weekend,Job-seeking,10
+LRN-1686,Data Science,Weekend,Student,17
+LRN-1687,AI,Weekend,Job-seeking,15
+LRN-1688,Web Dev,Weekend,,27
+LRN-1689,Web Dev,Self-paced,Job-seeking,4
+LRN-1690,Web Dev,Weekend,Student,17
+LRN-1691,Web Dev,Self-paced,,24
+LRN-1692,AI,Weekday,Employed,15
+LRN-1693,AI,Weekend,Student,3
+LRN-1694,Data Science,Weekday,Employed,24
+LRN-1695,Web Dev,Weekday,Job-seeking,24
+LRN-1696,Data Science,Self-paced,Job-seeking,5
+LRN-1697,AI,Self-paced,Student,20
+LRN-1698,Data Science,Weekday,Job-seeking,9
+LRN-1699,Cloud,Weekday,Job-seeking,27
+LRN-1700,AI,Weekday,Student,21
+LRN-1701,Data Science,Weekday,Job-seeking,3
+LRN-1702,Cloud,Weekday,Employed,5
+LRN-1703,AI,Weekday,,25
+LRN-1704,Web Dev,Weekday,Student,11
+LRN-1705,AI,Weekend,Job-seeking,30
+LRN-1706,AI,Weekend,Job-seeking,22
+LRN-1707,Data Science,Self-paced,Employed,9
+LRN-1708,Web Dev,Self-paced,Employed,21
+LRN-1709,Cloud,Weekend,Job-seeking,3
+LRN-1710,Data Science,Self-paced,Job-seeking,26
+LRN-1711,Web Dev,Self-paced,,19
+LRN-1712,Web Dev,Weekend,Employed,16
+LRN-1713,Web Dev,Self-paced,Job-seeking,27
+LRN-1714,Data Science,Weekend,Employed,28
+LRN-1715,Data Science,Weekday,Job-seeking,15
+LRN-1716,Web Dev,Weekday,Student,7
+LRN-1717,Cloud,Weekend,Student,16
+LRN-1718,Cloud,Self-paced,Employed,20
+LRN-1719,Cloud,Self-paced,Student,25
+LRN-1720,Web Dev,Weekend,Job-seeking,5
+LRN-1721,AI,Weekend,Student,16
+LRN-1722,Cloud,Weekend,Student,26
+LRN-1723,Web Dev,Weekday,Job-seeking,22
+LRN-1724,Cloud,Self-paced,Job-seeking,17
+LRN-1725,Cloud,Self-paced,Employed,9
+LRN-1726,Data Science,Weekend,Employed,23
+LRN-1727,Data Science,Weekday,Employed,14
+LRN-1728,AI,Weekday,Job-seeking,30
+LRN-1729,Data Science,Weekday,Job-seeking,3
+LRN-1730,AI,Weekday,Student,16
+LRN-1731,AI,Weekend,Student,16
+LRN-1732,Data Science,Weekday,,30
+LRN-1733,AI,Self-paced,Student,20
+LRN-1734,Data Science,Self-paced,Job-seeking,20
+LRN-1735,Web Dev,Self-paced,Job-seeking,28
+LRN-1736,Cloud,Self-paced,Employed,30
+LRN-1737,Cloud,Weekend,Student,29
+LRN-1738,AI,Self-paced,Job-seeking,27
+LRN-1739,Cloud,Self-paced,Student,27
+LRN-1740,AI,Weekday,Student,4
+LRN-1741,Cloud,Weekend,Student,12
+LRN-1742,Data Science,Weekend,Student,13
+LRN-1743,Cloud,Weekday,Employed,27
+LRN-1744,AI,Weekday,Student,18
+LRN-1745,Cloud,Weekday,Student,17
+LRN-1746,AI,Weekend,Employed,4
+LRN-1747,Data Science,Weekend,Student,24
+LRN-1748,Data Science,Weekend,Job-seeking,19
+LRN-1749,Web Dev,Weekend,Student,22
+LRN-1750,Data Science,Self-paced,Job-seeking,8
+LRN-1751,Web Dev,Self-paced,Job-seeking,5
+LRN-1752,Cloud,Weekday,Student,16
+LRN-1753,Web Dev,Self-paced,Job-seeking,21
+LRN-1754,Cloud,Weekend,Employed,21
+LRN-1755,Web Dev,Weekday,Student,29
+LRN-1756,AI,Self-paced,Employed,23
+LRN-1757,Cloud,Self-paced,Job-seeking,29
+LRN-1758,Web Dev,Weekend,Employed,28
+LRN-1759,AI,Weekend,Job-seeking,14
+LRN-1760,Cloud,Weekday,Job-seeking,7
+LRN-1761,AI,Weekday,Student,3
+LRN-1762,Cloud,Weekend,Student,22
+LRN-1763,Data Science,Self-paced,Employed,15
+LRN-1764,Cloud,Self-paced,Job-seeking,14
+LRN-1765,Web Dev,Weekend,Student,8
+LRN-1766,Data Science,Self-paced,Job-seeking,25
+LRN-1767,Web Dev,Self-paced,,10
+LRN-1768,AI,Weekend,Job-seeking,3
+LRN-1769,AI,Weekend,Student,6
+LRN-1770,Web Dev,Weekday,Employed,3
+LRN-1771,AI,Weekend,Job-seeking,16
+LRN-1772,Data Science,Self-paced,Job-seeking,7
+LRN-1773,Cloud,Weekday,Employed,27
+LRN-1774,Cloud,Weekend,Student,20
+LRN-1775,Web Dev,Weekday,Job-seeking,4
+LRN-1776,AI,Weekend,Student,6
+LRN-1777,Data Science,Self-paced,Job-seeking,27
+LRN-1778,AI,Self-paced,Employed,20
+LRN-1779,Data Science,Self-paced,Employed,16
+LRN-1780,Cloud,Weekday,Job-seeking,30
+LRN-1781,Cloud,Weekend,Student,19
+LRN-1782,Cloud,Self-paced,Employed,27
+LRN-1783,Cloud,Weekday,Student,10
+LRN-1784,Web Dev,Weekend,Student,14
+LRN-1785,AI,Self-paced,Student,23
+LRN-1786,Cloud,Weekend,Job-seeking,12
+LRN-1787,Cloud,Weekday,Student,22
+LRN-1788,Data Science,Weekday,Job-seeking,27
+LRN-1789,Data Science,Self-paced,Job-seeking,20
+LRN-1790,Cloud,Weekday,Job-seeking,6
+LRN-1791,Cloud,Weekday,Job-seeking,30
+LRN-1792,Data Science,Weekday,Student,29
+LRN-1793,Data Science,Weekday,Student,5
+LRN-1794,AI,Self-paced,Job-seeking,25
+LRN-1795,Data Science,Self-paced,Student,27
+LRN-1796,Web Dev,Self-paced,Student,23
+LRN-1797,Web Dev,Self-paced,Student,20
+LRN-1798,Data Science,Self-paced,Student,26
+LRN-1799,Web Dev,Weekend,Student,15
+LRN-1800,Data Science,Self-paced,Employed,24
+LRN-1801,Data Science,Weekend,Job-seeking,15
+LRN-1802,Web Dev,Self-paced,Student,14
+LRN-1803,Data Science,Weekday,Student,27
+LRN-1804,AI,Self-paced,Employed,20
+LRN-1805,AI,Weekday,Student,15
+LRN-1806,Data Science,Weekend,Job-seeking,18
+LRN-1807,Web Dev,Self-paced,Student,10
+LRN-1808,AI,Weekday,Employed,13
+LRN-1809,Cloud,Weekday,Job-seeking,28
+LRN-1810,Data Science,Weekend,Job-seeking,11
+LRN-1811,Web Dev,Weekend,Employed,15
+LRN-1812,Web Dev,Self-paced,Employed,5
+LRN-1813,Web Dev,Weekday,Student,12
+LRN-1814,AI,Self-paced,Student,6
+LRN-1815,Cloud,Weekend,Job-seeking,18
+LRN-1816,AI,Self-paced,Student,18
+LRN-1817,Data Science,Weekday,Job-seeking,5
+LRN-1818,Data Science,Self-paced,Student,4
+LRN-1819,Web Dev,Self-paced,Job-seeking,16
+LRN-1820,Cloud,Self-paced,Job-seeking,20
+LRN-1821,AI,Weekday,Employed,11
+LRN-1822,Web Dev,Self-paced,Student,12
+LRN-1823,Cloud,Weekday,Employed,22
+LRN-1824,Cloud,Weekday,Job-seeking,29
+LRN-1825,Web Dev,Weekend,Student,27
+LRN-1826,Cloud,Self-paced,Student,21
+LRN-1827,Web Dev,Self-paced,Student,13
+LRN-1828,AI,Weekend,Employed,24
+LRN-1829,Web Dev,Weekday,Employed,27
+LRN-1830,AI,Weekday,Employed,6
+LRN-1831,Web Dev,Self-paced,Job-seeking,10
+LRN-1832,Web Dev,Self-paced,Employed,10
+LRN-1833,AI,Self-paced,Student,24
+LRN-1834,Cloud,Weekend,Student,4
+LRN-1835,Cloud,Weekend,Job-seeking,12
+LRN-1836,AI,Weekend,Employed,6
+LRN-1837,AI,Self-paced,Employed,10
+LRN-1838,AI,Weekend,Student,23
+LRN-1839,Cloud,Self-paced,Student,11
+LRN-1840,Cloud,Weekend,Employed,13
+LRN-1841,AI,Weekend,Job-seeking,8
+LRN-1842,Data Science,Self-paced,Student,16
+LRN-1843,Data Science,Weekday,Student,25
+LRN-1844,Web Dev,Self-paced,,3
+LRN-1845,AI,Weekday,Job-seeking,14
+LRN-1846,AI,Weekend,Job-seeking,28
+LRN-1847,AI,Self-paced,Student,9
+LRN-1848,Data Science,Self-paced,Student,4
+LRN-1849,Web Dev,Self-paced,Job-seeking,21
+LRN-1850,Cloud,Weekend,Employed,28
+LRN-1851,AI,Self-paced,Student,14
+LRN-1852,AI,Weekday,Employed,7
+LRN-1853,Cloud,Self-paced,Employed,9
+LRN-1854,AI,Weekend,Student,25
+LRN-1855,Web Dev,Weekend,Employed,9
+LRN-1856,Cloud,Weekend,Student,9
+LRN-1857,Data Science,Weekday,Student,4
+LRN-1858,Web Dev,Weekday,Job-seeking,18
+LRN-1859,Data Science,Weekend,Employed,22
+LRN-1860,Web Dev,Weekday,Employed,27
+LRN-1861,Web Dev,Weekday,Job-seeking,24
+LRN-1862,AI,Weekend,Student,7
+LRN-1863,AI,Weekend,Job-seeking,21
+LRN-1864,Cloud,Self-paced,Employed,7
+LRN-1865,Data Science,Weekday,Student,24
+LRN-1866,AI,Weekday,Employed,26
+LRN-1867,AI,Weekend,Student,11
+LRN-1868,Data Science,Self-paced,Job-seeking,3
+LRN-1869,Data Science,Self-paced,Student,8
+LRN-1870,Cloud,Weekend,Employed,16
+LRN-1871,Data Science,Weekday,Job-seeking,26
+LRN-1872,Web Dev,Self-paced,Student,8
+LRN-1873,Data Science,Weekday,Student,19
+LRN-1874,AI,Self-paced,Student,5
+LRN-1875,AI,Weekend,Employed,26
+LRN-1876,Web Dev,Weekend,Student,5
+LRN-1877,AI,Weekday,,3
+LRN-1878,AI,Self-paced,Student,10
+LRN-1879,Cloud,Self-paced,Job-seeking,10
+LRN-1880,Cloud,Self-paced,,15
+LRN-1881,Data Science,Weekday,Job-seeking,18
+LRN-1882,Web Dev,Weekend,Job-seeking,6
+LRN-1883,Web Dev,Weekday,Student,7
+LRN-1884,AI,Self-paced,,20
+LRN-1885,AI,Weekday,Job-seeking,4
+LRN-1886,AI,Weekday,Job-seeking,6
+LRN-1887,AI,Weekday,Employed,3
+LRN-1888,Data Science,Weekend,Student,28
+LRN-1889,Web Dev,Weekend,Student,7
+LRN-1890,Web Dev,Weekend,Employed,26
+LRN-1891,AI,Weekend,Student,9
+LRN-1892,Data Science,Weekend,Student,5
+LRN-1893,AI,Weekend,Student,22
+LRN-1894,Web Dev,Weekend,Student,17
+LRN-1895,Cloud,Weekday,Employed,29
+LRN-1896,Web Dev,Weekday,Job-seeking,11
+LRN-1897,Web Dev,Self-paced,Employed,12
+LRN-1898,Web Dev,Self-paced,Student,16
+LRN-1899,Web Dev,Weekend,Student,26
+LRN-1900,Web Dev,Self-paced,,3
+LRN-1901,Data Science,Weekday,Job-seeking,7
+LRN-1902,AI,Self-paced,Employed,24
+LRN-1903,Data Science,Weekend,Job-seeking,26
+LRN-1904,Data Science,Weekend,Employed,4
+LRN-1905,Web Dev,Weekday,Student,6
+LRN-1906,Cloud,Self-paced,Employed,12
+LRN-1907,Data Science,Weekday,Student,18
+LRN-1908,AI,Weekend,Job-seeking,22
+LRN-1909,Web Dev,Weekday,Student,5
+LRN-1910,AI,Weekend,Employed,5
+LRN-1911,Cloud,Weekday,Job-seeking,26
+LRN-1912,Web Dev,Weekend,Student,4
+LRN-1913,AI,Self-paced,Employed,17
+LRN-1914,Web Dev,Weekend,Student,6
+LRN-1915,AI,Weekend,Employed,8
+LRN-1916,AI,Self-paced,Job-seeking,18
+LRN-1917,Cloud,Self-paced,Employed,20
+LRN-1918,Web Dev,Self-paced,Student,3
+LRN-1919,AI,Weekday,Employed,3
+LRN-1920,Web Dev,Self-paced,Job-seeking,30
+LRN-1921,AI,Self-paced,Job-seeking,6
+LRN-1922,Web Dev,Weekday,Job-seeking,24
+LRN-1923,Data Science,Weekend,Job-seeking,3
+LRN-1924,Cloud,Weekday,Job-seeking,4
+LRN-1925,Web Dev,Self-paced,Student,9
+LRN-1926,AI,Weekend,Employed,15
+LRN-1927,Cloud,Self-paced,Employed,13
+LRN-1928,AI,Weekend,Employed,7
+LRN-1929,Cloud,Self-paced,Job-seeking,17
+LRN-1930,AI,Weekend,Employed,14
+LRN-1931,Cloud,Weekend,Job-seeking,9
+LRN-1932,Web Dev,Weekend,Employed,20
+LRN-1933,Web Dev,Weekday,Employed,3
+LRN-1934,AI,Weekday,Employed,27
+LRN-1935,Data Science,Weekday,Job-seeking,5
+LRN-1936,Data Science,Weekend,Employed,29
+LRN-1937,AI,Self-paced,Employed,28
+LRN-1938,AI,Weekend,Student,10
+LRN-1939,Data Science,Weekday,,9
+LRN-1940,Web Dev,Self-paced,Employed,11
+LRN-1941,Data Science,Weekday,Employed,16
+LRN-1942,AI,Weekend,Job-seeking,15
+LRN-1943,Web Dev,Weekend,Job-seeking,26
+LRN-1944,Cloud,Weekend,Employed,6
+LRN-1945,Web Dev,Weekend,Employed,10
+LRN-1946,Cloud,Self-paced,Student,3
+LRN-1947,Web Dev,Weekend,Student,21
+LRN-1948,AI,Weekend,Employed,23
+LRN-1949,AI,Self-paced,Job-seeking,26
+LRN-1950,AI,Self-paced,Employed,26
+LRN-1951,Web Dev,Weekday,Employed,28
+LRN-1952,Data Science,Weekend,Employed,9
+LRN-1953,Data Science,Weekday,Student,14
+LRN-1954,Cloud,Weekend,Employed,9
+LRN-1955,AI,Self-paced,Employed,4
+LRN-1956,Web Dev,Weekday,Employed,15
+LRN-1957,Web Dev,Weekday,Job-seeking,11
+LRN-1958,Web Dev,Weekend,Job-seeking,17
+LRN-1959,Cloud,Weekday,,28
+LRN-1960,Web Dev,Self-paced,Student,18
+LRN-1961,Web Dev,Weekend,Job-seeking,28
+LRN-1962,AI,Weekend,,21
+LRN-1963,Web Dev,Self-paced,Student,23
+LRN-1964,Cloud,Weekday,Job-seeking,16
+LRN-1965,AI,Self-paced,Employed,13
+LRN-1966,Web Dev,Weekday,Employed,26
+LRN-1967,Data Science,Weekend,Job-seeking,25
+LRN-1968,AI,Weekday,Student,12
+LRN-1969,Data Science,Weekday,Student,25
+LRN-1970,AI,Weekday,Student,7
+LRN-1971,Web Dev,Weekday,Job-seeking,28
+LRN-1972,Cloud,Weekday,Employed,18
+LRN-1973,Cloud,Self-paced,,12
+LRN-1974,AI,Self-paced,Student,21
+LRN-1975,AI,Weekday,Job-seeking,8
+LRN-1976,Data Science,Weekday,Job-seeking,10
+LRN-1977,AI,Weekday,Student,22
+LRN-1978,Web Dev,Weekday,Job-seeking,22
+LRN-1979,Cloud,Weekend,Job-seeking,14
+LRN-1980,AI,Self-paced,Job-seeking,12
+LRN-1981,AI,Self-paced,Employed,22
+LRN-1982,AI,Self-paced,Employed,8
+LRN-1983,Web Dev,Weekday,Employed,3
+LRN-1984,Web Dev,Weekday,Job-seeking,30
+LRN-1985,Web Dev,Weekend,Student,4
+LRN-1986,Data Science,Self-paced,Job-seeking,21
+LRN-1987,Web Dev,Weekend,Employed,27
+LRN-1988,Cloud,Weekday,Job-seeking,28
+LRN-1989,Cloud,Weekend,Student,16
+LRN-1990,Data Science,Self-paced,Student,14
+LRN-1991,AI,Self-paced,Student,25
+LRN-1992,AI,Weekday,Student,19
+LRN-1993,AI,Self-paced,Student,15
+LRN-1994,Data Science,Weekend,Job-seeking,19
+LRN-1995,Cloud,Weekend,Job-seeking,15
+LRN-1996,Cloud,Weekday,Job-seeking,7
+LRN-1997,Web Dev,Weekday,Job-seeking,22
+LRN-1998,Web Dev,Weekend,Job-seeking,16
+LRN-1999,Web Dev,Self-paced,Job-seeking,8
+LRN-2000,AI,Weekend,Employed,12
+LRN-2001,AI,Weekend,Job-seeking,19
+LRN-2002,Web Dev,Self-paced,Employed,10
+LRN-2003,AI,Weekend,,25
+LRN-2004,AI,Self-paced,Employed,26
+LRN-2005,Data Science,Self-paced,Student,4
+LRN-2006,Web Dev,Weekend,Employed,28
+LRN-2007,Cloud,Self-paced,Student,22
+LRN-2008,Web Dev,Self-paced,Student,28
+LRN-2009,Web Dev,Weekday,Job-seeking,19
+LRN-2010,Cloud,Weekday,Student,20
+LRN-2011,Web Dev,Self-paced,Job-seeking,23
+LRN-2012,AI,Weekday,Job-seeking,28
+LRN-2013,Cloud,Weekend,Job-seeking,23
+LRN-2014,AI,Self-paced,Job-seeking,24
+LRN-2015,Web Dev,Self-paced,Job-seeking,9
+LRN-2016,Cloud,Weekday,Job-seeking,20
+LRN-2017,AI,Weekday,Employed,18
+LRN-2018,Data Science,Weekend,Student,6
+LRN-2019,Web Dev,Weekday,Employed,19
+LRN-2020,AI,Weekday,Student,22
+LRN-2021,AI,Self-paced,Employed,28
+LRN-2022,Data Science,Weekend,Student,8
+LRN-2023,Cloud,Weekend,Job-seeking,21
+LRN-2024,AI,Weekday,Student,22
+LRN-2025,Data Science,Weekday,Student,10
+LRN-2026,Cloud,Weekend,Employed,13
+LRN-2027,Cloud,Self-paced,Job-seeking,16
+LRN-2028,Cloud,Self-paced,Job-seeking,15
+LRN-2029,Web Dev,Weekday,Job-seeking,5
+LRN-2030,AI,Weekend,Employed,8
+LRN-2031,Web Dev,Self-paced,Employed,27
+LRN-2032,Web Dev,Self-paced,Student,15
+LRN-2033,AI,Weekend,Employed,21
+LRN-2034,AI,Self-paced,Student,4
+LRN-2035,AI,Weekend,Student,22
+LRN-2036,Web Dev,Weekend,Employed,13
+LRN-2037,Data Science,Self-paced,Student,10
+LRN-2038,Cloud,Self-paced,,3
+LRN-2039,Web Dev,Self-paced,Employed,8
+LRN-2040,Web Dev,Self-paced,Student,13
+LRN-2041,Data Science,Self-paced,Employed,8
+LRN-2042,Cloud,Self-paced,Student,29
+LRN-2043,Data Science,Weekend,Student,15
+LRN-2044,AI,Weekend,Student,18
+LRN-2045,Data Science,Weekend,Student,12
+LRN-2046,Cloud,Weekday,Employed,6
+LRN-2047,AI,Self-paced,Employed,23
+LRN-2048,AI,Self-paced,Student,16
+LRN-2049,Cloud,Weekend,Job-seeking,26
+LRN-2050,Cloud,Weekend,Student,4
+LRN-2051,Cloud,Weekend,Employed,3
+LRN-2052,Cloud,Self-paced,Job-seeking,9
+LRN-2053,AI,Weekday,Student,8
+LRN-2054,AI,Weekend,Employed,16
+LRN-2055,Web Dev,Weekend,Student,24
+LRN-2056,Web Dev,Weekday,Employed,22
+LRN-2057,Web Dev,Weekday,Student,17
+LRN-2058,AI,Weekday,Job-seeking,16
+LRN-2059,Web Dev,Self-paced,Employed,23
+LRN-2060,Cloud,Self-paced,Employed,20
+LRN-2061,Web Dev,Weekday,Job-seeking,16
+LRN-2062,Web Dev,Weekend,Student,10
+LRN-2063,Web Dev,Self-paced,Employed,22
+LRN-2064,Data Science,Weekday,Employed,3
+LRN-2065,AI,Weekday,Job-seeking,16
+LRN-2066,Data Science,Self-paced,Employed,18
+LRN-2067,Web Dev,Weekend,Employed,9
+LRN-2068,Data Science,Weekday,Job-seeking,16
+LRN-2069,Cloud,Weekday,Job-seeking,29
+LRN-2070,Cloud,Self-paced,Employed,28
+LRN-2071,Cloud,Weekend,Employed,25
+LRN-2072,Cloud,Weekend,Job-seeking,18
+LRN-2073,Web Dev,Weekday,Employed,16
+LRN-2074,AI,Weekend,Job-seeking,8
+LRN-2075,Cloud,Weekend,Employed,15
+LRN-2076,Cloud,Self-paced,Student,8
+LRN-2077,Data Science,Weekday,Student,20
+LRN-2078,Cloud,Weekday,Employed,20
+LRN-2079,Cloud,Weekday,Student,10
+LRN-2080,AI,Self-paced,Student,14
+LRN-2081,Cloud,Self-paced,Student,9
+LRN-2082,Cloud,Weekday,Student,14
+LRN-2083,AI,Self-paced,Student,27
+LRN-2084,Cloud,Self-paced,Employed,13
+LRN-2085,Data Science,Weekend,Employed,30
+LRN-2086,Data Science,Weekend,Student,8
+LRN-2087,AI,Weekday,Job-seeking,23
+LRN-2088,Cloud,Weekend,Student,11
+LRN-2089,Cloud,Weekday,Student,11
+LRN-2090,Web Dev,Weekday,Employed,5
+LRN-2091,Data Science,Weekend,Employed,21
+LRN-2092,AI,Weekend,Employed,29
+LRN-2093,Web Dev,Weekday,Job-seeking,13
+LRN-2094,Web Dev,Weekend,Employed,27
+LRN-2095,Data Science,Weekend,Student,9
+LRN-2096,Web Dev,Weekday,Employed,10
+LRN-2097,Data Science,Self-paced,Student,8
+LRN-2098,AI,Weekend,Student,28
+LRN-2099,Data Science,Weekend,Job-seeking,15
+LRN-2100,Web Dev,Weekend,Student,22
+LRN-2101,Web Dev,Weekend,Student,11
+LRN-2102,Data Science,Weekend,Student,12
+LRN-2103,Cloud,Weekend,Employed,21
+LRN-2104,Cloud,Self-paced,Student,14
+LRN-2105,Data Science,Weekday,Job-seeking,4
+LRN-2106,AI,Weekend,Employed,14
+LRN-2107,Data Science,Weekend,Student,10
+LRN-2108,Web Dev,Self-paced,Student,3
+LRN-2109,AI,Weekday,Employed,12
+LRN-2110,Web Dev,Self-paced,Employed,13
+LRN-2111,AI,Weekday,Employed,11
+LRN-2112,Data Science,Weekend,Student,17
+LRN-2113,AI,Weekday,Student,29
+LRN-2114,Data Science,Weekday,Employed,27
+LRN-2115,Cloud,Weekend,Employed,9
+LRN-2116,Cloud,Weekend,Job-seeking,3
+LRN-2117,AI,Self-paced,Job-seeking,19
+LRN-2118,Cloud,Self-paced,Employed,12
+LRN-2119,AI,Self-paced,Job-seeking,8
+LRN-2120,Data Science,Weekday,Employed,21
+LRN-2121,Cloud,Weekend,Employed,8
+LRN-2122,AI,Weekend,Student,26
+LRN-2123,Data Science,Weekday,Employed,9
+LRN-2124,Cloud,Weekend,Student,10
+LRN-2125,AI,Weekend,,30
+LRN-2126,Web Dev,Self-paced,Student,9
+LRN-2127,Web Dev,Weekend,Job-seeking,20
+LRN-2128,Cloud,Weekend,Employed,6
+LRN-2129,Web Dev,Weekday,Student,13
+LRN-2130,AI,Weekend,Employed,17
+LRN-2131,Web Dev,Weekday,Student,28
+LRN-2132,Data Science,Self-paced,Student,14
+LRN-2133,Web Dev,Weekend,Job-seeking,18
+LRN-2134,AI,Self-paced,Job-seeking,17
+LRN-2135,Cloud,Weekday,Employed,17
+LRN-2136,AI,Weekday,Employed,5
+LRN-2137,AI,Weekend,Student,29
+LRN-2138,Data Science,Weekend,Student,13
+LRN-2139,Data Science,Weekday,Job-seeking,20
+LRN-2140,Data Science,Weekend,Job-seeking,27
+LRN-2141,AI,Weekday,Job-seeking,24
+LRN-2142,Cloud,Weekday,Employed,14
+LRN-2143,Data Science,Self-paced,Job-seeking,11
+LRN-2144,Data Science,Weekend,Job-seeking,5
+LRN-2145,Cloud,Weekday,Job-seeking,15
+LRN-2146,AI,Weekend,Employed,25
+LRN-2147,Data Science,Self-paced,Student,29
+LRN-2148,Web Dev,Self-paced,,20
+LRN-2149,Cloud,Weekend,Employed,23
+LRN-2150,Data Science,Weekday,Student,17
+LRN-2151,Cloud,Self-paced,Job-seeking,18
+LRN-2152,Data Science,Weekend,Job-seeking,15
+LRN-2153,Data Science,Self-paced,Employed,4
+LRN-2154,Web Dev,Weekday,Employed,27
+LRN-2155,Data Science,Weekday,Student,17
+LRN-2156,Web Dev,Weekday,Employed,24
+LRN-2157,Cloud,Self-paced,Employed,21
+LRN-2158,Web Dev,Weekend,Job-seeking,20
+LRN-2159,AI,Weekday,Student,9
+LRN-2160,AI,Self-paced,Job-seeking,25
+LRN-2161,Cloud,Weekend,Job-seeking,30
+LRN-2162,Web Dev,Weekend,Employed,17
+LRN-2163,AI,Self-paced,Job-seeking,4
+LRN-2164,AI,Weekend,Student,21
+LRN-2165,Web Dev,Weekday,Employed,24
+LRN-2166,Data Science,Weekday,Job-seeking,9
+LRN-2167,Web Dev,Self-paced,Student,11
+LRN-2168,Web Dev,Weekday,Employed,22
+LRN-2169,Web Dev,Weekend,,24
+LRN-2170,AI,Self-paced,Student,17
+LRN-2171,Cloud,Weekday,Student,13
+LRN-2172,Data Science,Self-paced,Employed,24
+LRN-2173,AI,Self-paced,Job-seeking,9
+LRN-2174,AI,Weekend,Employed,24
+LRN-2175,Web Dev,Weekday,Employed,19
+LRN-2176,AI,Weekend,Job-seeking,18
+LRN-2177,Web Dev,Self-paced,Employed,28
+LRN-2178,Web Dev,Weekend,Employed,9
+LRN-2179,Web Dev,Weekday,Job-seeking,18
+LRN-2180,Cloud,Self-paced,Student,10
+LRN-2181,Data Science,Weekday,Student,24
+LRN-2182,Web Dev,Weekday,Employed,8
+LRN-2183,Cloud,Self-paced,Employed,4
+LRN-2184,Web Dev,Weekend,Student,4
+LRN-2185,Data Science,Weekday,Employed,20
+LRN-2186,AI,Weekday,Job-seeking,6
+LRN-2187,Web Dev,Weekday,Student,24
+LRN-2188,AI,Self-paced,Employed,18
+LRN-2189,AI,Weekday,Employed,9
+LRN-2190,Cloud,Weekday,Employed,3
+LRN-2191,Data Science,Self-paced,Job-seeking,8
+LRN-2192,AI,Weekend,Student,17
+LRN-2193,Cloud,Self-paced,Student,26
+LRN-2194,Cloud,Weekday,Employed,6
+LRN-2195,AI,Self-paced,Job-seeking,26
+LRN-2196,Web Dev,Weekend,Job-seeking,18
+LRN-2197,Web Dev,Weekday,Job-seeking,28
+LRN-2198,AI,Weekend,Student,18
+LRN-2199,Cloud,Weekend,Student,5
+LRN-2200,Web Dev,Weekday,Employed,23
+LRN-2201,AI,Self-paced,,25
+LRN-2202,AI,Self-paced,Job-seeking,20
+LRN-2203,Data Science,Weekday,Student,6
+LRN-2204,AI,Self-paced,Student,20
+LRN-2205,Cloud,Weekday,Employed,5
+LRN-2206,AI,Self-paced,Student,6
+LRN-2207,Web Dev,Weekend,Student,15
+LRN-2208,Cloud,Weekend,Employed,25
+LRN-2209,Data Science,Weekend,Job-seeking,24
+LRN-2210,Web Dev,Weekend,Student,19
+LRN-2211,AI,Weekend,Employed,8
+LRN-2212,AI,Weekend,Student,21
+LRN-2213,Data Science,Weekend,Job-seeking,7
+LRN-2214,Data Science,Weekend,Job-seeking,17
+LRN-2215,Cloud,Weekend,Student,22
+LRN-2216,Cloud,Self-paced,Employed,22
+LRN-2217,AI,Self-paced,Student,17
+LRN-2218,Web Dev,Weekday,Job-seeking,27
+LRN-2219,AI,Weekday,Employed,14
+LRN-2220,Cloud,Self-paced,Employed,10
+LRN-2221,AI,Weekend,Student,10
+LRN-2222,AI,Weekday,Job-seeking,28
+LRN-2223,Cloud,Weekend,Student,7
+LRN-2224,AI,Weekday,Job-seeking,26
+LRN-2225,Data Science,Weekday,Student,30
+LRN-2226,Cloud,Weekend,Job-seeking,22
+LRN-2227,Cloud,Weekday,Student,29
+LRN-2228,Cloud,Self-paced,Student,21
+LRN-2229,Cloud,Weekend,Student,16
+LRN-2230,Cloud,Weekday,Job-seeking,17
+LRN-2231,AI,Weekday,Job-seeking,4
+LRN-2232,Web Dev,Weekday,Student,27
+LRN-2233,AI,Weekday,Student,28
+LRN-2234,Cloud,Weekend,Job-seeking,7
+LRN-2235,Cloud,Self-paced,Job-seeking,3
+LRN-2236,Web Dev,Weekday,Job-seeking,7
+LRN-2237,Data Science,Weekend,Job-seeking,19
+LRN-2238,Web Dev,Self-paced,Job-seeking,16
+LRN-2239,Web Dev,Weekend,Employed,27
+LRN-2240,Web Dev,Self-paced,Job-seeking,21
+LRN-2241,AI,Weekend,Job-seeking,8
+LRN-2242,Web Dev,Self-paced,Student,28
+LRN-2243,Web Dev,Self-paced,Employed,15
+LRN-2244,Data Science,Weekend,Student,9
+LRN-2245,Cloud,Weekday,Student,28
+LRN-2246,Data Science,Weekday,Employed,23
+LRN-2247,Cloud,Self-paced,Employed,26
+LRN-2248,Data Science,Weekend,Employed,12
+LRN-2249,AI,Self-paced,Employed,28
+LRN-2250,Cloud,Self-paced,Employed,7
+LRN-2251,AI,Weekday,Student,18
+LRN-2252,Data Science,Weekend,Job-seeking,8
+LRN-2253,Data Science,Weekday,Job-seeking,15
+LRN-2254,Cloud,Weekday,Employed,26
+LRN-2255,Cloud,Weekday,Job-seeking,3
+LRN-2256,Data Science,Self-paced,Job-seeking,24
+LRN-2257,AI,Weekend,Job-seeking,15
+LRN-2258,AI,Self-paced,Student,13
+LRN-2259,Cloud,Weekend,Student,26
+LRN-2260,AI,Weekend,Student,19
+LRN-2261,Cloud,Self-paced,Employed,27
+LRN-2262,Data Science,Weekend,,21
+LRN-2263,Data Science,Weekday,Student,7
+LRN-2264,Data Science,Weekday,Student,11
+LRN-2265,Data Science,Weekday,Job-seeking,25
+LRN-2266,Web Dev,Weekday,Student,17
+LRN-2267,Web Dev,Self-paced,Job-seeking,3
+LRN-2268,Cloud,Self-paced,Student,6
+LRN-2269,AI,Weekend,Employed,15
+LRN-2270,Cloud,Weekday,Employed,16
+LRN-2271,AI,Self-paced,Student,29
+LRN-2272,Data Science,Weekday,Employed,19
+LRN-2273,Cloud,Weekend,Student,29
+LRN-2274,Cloud,Self-paced,Employed,20
+LRN-2275,Cloud,Weekday,Job-seeking,8
+LRN-2276,Web Dev,Weekday,,29
+LRN-2277,Data Science,Self-paced,Student,22
+LRN-2278,Web Dev,Self-paced,Student,19
+LRN-2279,Cloud,Weekend,Job-seeking,28
+LRN-2280,Data Science,Self-paced,Job-seeking,13
+LRN-2281,Web Dev,Weekend,Employed,14
+LRN-2282,Web Dev,Weekday,Employed,22
+LRN-2283,AI,Weekday,Employed,8
+LRN-2284,AI,Weekend,Job-seeking,22
+LRN-2285,Cloud,Weekend,Employed,29
+LRN-2286,Data Science,Self-paced,Employed,7
+LRN-2287,AI,Weekend,Student,25
+LRN-2288,Web Dev,Weekday,Job-seeking,19
+LRN-2289,AI,Weekday,Job-seeking,10
+LRN-2290,Web Dev,Weekday,Job-seeking,23
+LRN-2291,Web Dev,Weekend,Employed,11
+LRN-2292,Web Dev,Weekday,Employed,3
+LRN-2293,AI,Weekend,Job-seeking,27
+LRN-2294,Data Science,Weekend,Employed,20
+LRN-2295,Web Dev,Weekday,Student,8
+LRN-2296,AI,Weekend,Student,27
+LRN-2297,AI,Weekday,Job-seeking,29
+LRN-2298,AI,Self-paced,Student,27
+LRN-2299,Data Science,Weekend,Job-seeking,30
+LRN-2300,AI,Weekday,Employed,22
+LRN-2301,Cloud,Self-paced,Job-seeking,4
+LRN-2302,Data Science,Self-paced,Student,10
+LRN-2303,Data Science,Weekend,Job-seeking,17
+LRN-2304,AI,Weekend,Job-seeking,26
+LRN-2305,Cloud,Self-paced,Student,4
+LRN-2306,Cloud,Self-paced,Student,27
+LRN-2307,AI,Self-paced,Job-seeking,18
+LRN-2308,Data Science,Weekend,Employed,29
+LRN-2309,Data Science,Weekend,Employed,19
+LRN-2310,Cloud,Weekday,Student,9
+LRN-2311,Web Dev,Weekend,Student,8
+LRN-2312,Web Dev,Self-paced,,25
+LRN-2313,Data Science,Self-paced,Employed,14
+LRN-2314,AI,Self-paced,Job-seeking,15
+LRN-2315,Cloud,Weekday,Student,21
+LRN-2316,Data Science,Weekday,Job-seeking,15
+LRN-2317,Web Dev,Weekend,Student,25
+LRN-2318,Web Dev,Weekend,Student,25
+LRN-2319,Web Dev,Self-paced,Student,9
+LRN-2320,Web Dev,Weekday,Employed,13
+LRN-2321,Cloud,Weekday,Job-seeking,26
+LRN-2322,Data Science,Weekday,Employed,29
+LRN-2323,Cloud,Self-paced,Student,28
+LRN-2324,AI,Weekday,Student,15
+LRN-2325,Web Dev,Weekday,Student,15
+LRN-2326,Web Dev,Weekend,Employed,16
+LRN-2327,Cloud,Weekday,Job-seeking,14
+LRN-2328,Cloud,Weekend,Job-seeking,15
+LRN-2329,Cloud,Self-paced,Job-seeking,14
+LRN-2330,AI,Weekend,Job-seeking,8
+LRN-2331,AI,Weekday,Employed,19
+LRN-2332,Data Science,Weekend,Job-seeking,8
+LRN-2333,Cloud,Weekend,Student,22
+LRN-2334,AI,Self-paced,Student,14
+LRN-2335,Data Science,Self-paced,,7
+LRN-2336,Data Science,Self-paced,Job-seeking,9
+LRN-2337,Data Science,Self-paced,Job-seeking,7
+LRN-2338,AI,Self-paced,Student,27
+LRN-2339,Web Dev,Weekend,Employed,21
+LRN-2340,Cloud,Weekend,Job-seeking,10
+LRN-2341,AI,Self-paced,Student,17
+LRN-2342,Cloud,Self-paced,Job-seeking,9
+LRN-2343,Data Science,Self-paced,Job-seeking,12
+LRN-2344,Data Science,Weekend,Job-seeking,21
+LRN-2345,Web Dev,Weekend,Job-seeking,22
+LRN-2346,Web Dev,Self-paced,Job-seeking,18
+LRN-2347,Web Dev,Weekend,Employed,11
+LRN-2348,Cloud,Weekend,Job-seeking,23
+LRN-2349,Web Dev,Weekend,Student,30
+LRN-2350,AI,Weekend,Job-seeking,8
+LRN-2351,AI,Weekday,Employed,30
+LRN-2352,AI,Weekday,,20
+LRN-2353,Web Dev,Self-paced,,14
+LRN-2354,Cloud,Weekend,Employed,27
+LRN-2355,AI,Weekend,Job-seeking,11
+LRN-2356,Web Dev,Weekday,Employed,10
+LRN-2357,Cloud,Weekend,Employed,25
+LRN-2358,AI,Weekend,Employed,8
+LRN-2359,AI,Weekend,Job-seeking,8
+LRN-2360,Data Science,Self-paced,Job-seeking,22
+LRN-2361,Data Science,Weekday,Student,22
+LRN-2362,AI,Weekend,Job-seeking,29
+LRN-2363,AI,Self-paced,Employed,10
+LRN-2364,Web Dev,Weekday,Student,6
+LRN-2365,Cloud,Weekday,Job-seeking,29
+LRN-2366,Web Dev,Weekday,Employed,22
+LRN-2367,Data Science,Weekend,Employed,10
+LRN-2368,AI,Weekend,Employed,8
+LRN-2369,Web Dev,Weekday,Student,8
+LRN-2370,Data Science,Weekday,Job-seeking,21
+LRN-2371,AI,Weekday,Student,15
+LRN-2372,AI,Self-paced,Student,29
+LRN-2373,Data Science,Weekday,Job-seeking,9
+LRN-2374,Cloud,Self-paced,Student,27
+LRN-2375,Data Science,Weekend,Employed,15
+LRN-2376,Cloud,Weekday,Job-seeking,22
+LRN-2377,Cloud,Weekend,Job-seeking,17
+LRN-2378,Cloud,Self-paced,Job-seeking,8
+LRN-2379,Web Dev,Self-paced,Student,28
+LRN-2380,Web Dev,Weekend,Employed,21
+LRN-2381,Cloud,Self-paced,Employed,6
+LRN-2382,Data Science,Weekend,Student,24
+LRN-2383,AI,Self-paced,Student,3
+LRN-2384,Web Dev,Weekend,Employed,23
+LRN-2385,Cloud,Weekday,Student,7
+LRN-2386,Web Dev,Weekend,Job-seeking,11
+LRN-2387,Data Science,Weekend,Employed,10
+LRN-2388,Web Dev,Weekday,Employed,27
+LRN-2389,Web Dev,Weekend,Employed,24
+LRN-2390,AI,Self-paced,Student,27
+LRN-2391,Data Science,Self-paced,Student,13
+LRN-2392,Cloud,Weekend,Job-seeking,30
+LRN-2393,AI,Weekday,Employed,12
+LRN-2394,Web Dev,Weekend,Student,29
+LRN-2395,AI,Self-paced,Student,23
+LRN-2396,Data Science,Self-paced,Employed,26
+LRN-2397,AI,Weekday,Student,8
+LRN-2398,AI,Weekday,Employed,5
+LRN-2399,Web Dev,Weekend,Job-seeking,19
+LRN-2400,Data Science,Weekday,Job-seeking,20
+LRN-2401,Data Science,Weekend,Student,6
+LRN-2402,AI,Self-paced,Job-seeking,11
+LRN-2403,Web Dev,Weekday,Employed,27
+LRN-2404,Web Dev,Weekend,Student,11
+LRN-2405,Cloud,Weekend,Student,14
+LRN-2406,Web Dev,Weekday,Job-seeking,6
+LRN-2407,Data Science,Weekday,Job-seeking,4
+LRN-2408,AI,Weekday,Job-seeking,26
+LRN-2409,AI,Weekday,Job-seeking,23
+LRN-2410,AI,Self-paced,Employed,18
+LRN-2411,Cloud,Weekend,Job-seeking,8
+LRN-2412,AI,Self-paced,Job-seeking,3
+LRN-2413,Data Science,Weekday,Student,23
+LRN-2414,Web Dev,Self-paced,Student,8
+LRN-2415,AI,Self-paced,Job-seeking,6
+LRN-2416,Cloud,Self-paced,,25
+LRN-2417,Cloud,Weekday,Job-seeking,14
+LRN-2418,Cloud,Weekend,Employed,6
+LRN-2419,Web Dev,Weekend,Employed,16
+LRN-2420,AI,Weekday,Employed,24
+LRN-2421,AI,Weekday,Student,14
+LRN-2422,Cloud,Weekend,Student,10
+LRN-2423,Cloud,Self-paced,Job-seeking,20
+LRN-2424,Data Science,Weekday,Job-seeking,28
+LRN-2425,Web Dev,Weekend,Student,26
+LRN-2426,Cloud,Weekend,Job-seeking,14
+LRN-2427,AI,Weekend,Employed,27
+LRN-2428,Web Dev,Self-paced,Job-seeking,7
+LRN-2429,Cloud,Weekend,Student,25
+LRN-2430,Data Science,Self-paced,Employed,4
+LRN-2431,Cloud,Weekend,Job-seeking,10
+LRN-2432,Cloud,Weekend,Job-seeking,5
+LRN-2433,Cloud,Weekday,Employed,17
+LRN-2434,Cloud,Self-paced,Employed,16
+LRN-2435,Cloud,Weekend,Student,24
+LRN-2436,Cloud,Self-paced,Employed,3
+LRN-2437,Cloud,Weekend,Job-seeking,13
+LRN-2438,Cloud,Self-paced,,23
+LRN-2439,Data Science,Weekday,Employed,27
+LRN-2440,Cloud,Weekday,,23
+LRN-2441,AI,Weekday,Job-seeking,14
+LRN-2442,AI,Self-paced,Student,7
+LRN-2443,Data Science,Weekend,Job-seeking,7
+LRN-2444,Cloud,Weekday,Employed,5
+LRN-2445,AI,Self-paced,Student,19
+LRN-2446,Cloud,Weekday,Student,23
+LRN-2447,Web Dev,Weekend,Student,25
+LRN-2448,AI,Weekend,Student,24
+LRN-2449,AI,Weekend,Student,15
+LRN-2450,Web Dev,Weekend,Employed,8
+LRN-2451,AI,Weekend,,21
+LRN-2452,Web Dev,Self-paced,Employed,29
+LRN-2453,AI,Weekend,Job-seeking,28
+LRN-2454,Cloud,Weekday,Employed,28
+LRN-2455,Cloud,Weekend,Employed,13
+LRN-2456,AI,Weekend,Job-seeking,8
+LRN-2457,Cloud,Self-paced,Employed,21
+LRN-2458,Cloud,Weekday,Employed,15
+LRN-2459,Web Dev,Weekend,Employed,19
+LRN-2460,Data Science,Self-paced,Job-seeking,3
+LRN-2461,Web Dev,Weekday,Student,27
+LRN-2462,Web Dev,Weekday,Job-seeking,15
+LRN-2463,Cloud,Weekday,Job-seeking,25
+LRN-2464,AI,Self-paced,Job-seeking,14
+LRN-2465,Data Science,Weekday,Student,9
+LRN-2466,Web Dev,Self-paced,Employed,30
+LRN-2467,AI,Self-paced,Student,10
+LRN-2468,Web Dev,Self-paced,Employed,19
+LRN-2469,Web Dev,Self-paced,Job-seeking,24
+LRN-2470,AI,Weekday,Student,22
+LRN-2471,AI,Self-paced,Employed,4
+LRN-2472,AI,Self-paced,Job-seeking,14
+LRN-2473,Data Science,Self-paced,Student,20
+LRN-2474,Web Dev,Weekend,Job-seeking,19
+LRN-2475,Data Science,Weekend,Employed,30
+LRN-2476,Data Science,Weekend,Job-seeking,25
+LRN-2477,Data Science,Weekday,Job-seeking,22
+LRN-2478,Cloud,Weekday,Job-seeking,3
+LRN-2479,AI,Weekday,Job-seeking,7
+LRN-2480,AI,Weekday,Job-seeking,14
+LRN-2481,Data Science,Self-paced,Student,17
+LRN-2482,Cloud,Self-paced,Employed,24
+LRN-2483,Data Science,Self-paced,Student,5
+LRN-2484,Web Dev,Weekend,Job-seeking,17
+LRN-2485,AI,Self-paced,Student,30
+LRN-2486,Cloud,Self-paced,Job-seeking,11
+LRN-2487,Data Science,Self-paced,Job-seeking,11
+LRN-2488,Data Science,Weekday,Employed,18
+LRN-2489,AI,Weekend,Student,3
+LRN-2490,Web Dev,Self-paced,Student,7
+LRN-2491,Cloud,Weekend,Student,30
+LRN-2492,Cloud,Weekend,Student,6
+LRN-2493,Web Dev,Weekday,Employed,10
+LRN-2494,Data Science,Self-paced,Student,27
+LRN-2495,Web Dev,Weekday,Employed,12
+LRN-2496,Cloud,Self-paced,Student,14
+LRN-2497,Data Science,Weekday,Student,8
+LRN-2498,Web Dev,Weekend,Job-seeking,26
+LRN-2499,Cloud,Self-paced,Student,10
+LRN-2500,Cloud,Self-paced,Job-seeking,29
+LRN-2501,AI,Weekend,Employed,23
+LRN-2502,Data Science,Weekday,Employed,4
+LRN-2503,Web Dev,Weekday,Employed,14
+LRN-2504,Cloud,Weekend,Student,7
+LRN-2505,AI,Weekend,Job-seeking,12
+LRN-2506,Web Dev,Weekend,Job-seeking,26
+LRN-2507,Web Dev,Self-paced,Employed,16
+LRN-2508,Web Dev,Weekday,Student,19
+LRN-2509,Cloud,Weekend,Job-seeking,26
+LRN-2510,Data Science,Weekend,Student,4
+LRN-2511,Cloud,Weekday,Job-seeking,7
+LRN-2512,Data Science,Weekday,Job-seeking,23
+LRN-2513,AI,Self-paced,Employed,16
+LRN-2514,Cloud,Weekday,Employed,16
+LRN-2515,Cloud,Weekend,Employed,26
+LRN-2516,Web Dev,Weekday,,28
+LRN-2517,AI,Self-paced,Employed,30
+LRN-2518,Web Dev,Weekend,Job-seeking,3
+LRN-2519,AI,Weekend,,6
+LRN-2520,AI,Weekend,Job-seeking,4
+LRN-2521,Data Science,Weekend,Job-seeking,3
+LRN-2522,Data Science,Self-paced,,22
+LRN-2523,Cloud,Self-paced,Employed,19
+LRN-2524,Data Science,Self-paced,Employed,14
+LRN-2525,Data Science,Self-paced,Employed,21
+LRN-2526,Web Dev,Weekday,Employed,21
+LRN-2527,AI,Weekday,Employed,18
+LRN-2528,AI,Weekend,Employed,20
+LRN-2529,AI,Weekday,Job-seeking,13
+LRN-2530,Cloud,Self-paced,Student,18
+LRN-2531,Cloud,Weekend,Employed,17
+LRN-2532,Web Dev,Weekend,,6
+LRN-2533,Cloud,Weekday,,21
+LRN-2534,Data Science,Self-paced,Student,7
+LRN-2535,Data Science,Self-paced,Employed,12
+LRN-2536,Cloud,Weekday,Student,14
+LRN-2537,Data Science,Weekday,Job-seeking,8
+LRN-2538,Web Dev,Self-paced,,15
+LRN-2539,Cloud,Weekend,Student,6
+LRN-2540,AI,Weekend,Employed,12
+LRN-2541,AI,Weekend,Student,25
+LRN-2542,Data Science,Weekday,,22
+LRN-2543,Data Science,Self-paced,Employed,20
+LRN-2544,Cloud,Self-paced,Employed,4
+LRN-2545,Data Science,Weekday,Employed,29
+LRN-2546,Cloud,Self-paced,Job-seeking,30
+LRN-2547,Data Science,Weekday,Student,9
+LRN-2548,AI,Weekend,Job-seeking,19
+LRN-2549,Data Science,Self-paced,Student,11
+LRN-2550,Cloud,Weekend,Employed,15
+LRN-2551,Web Dev,Self-paced,Job-seeking,9
+LRN-2552,AI,Weekday,Student,10
+LRN-2553,AI,Weekday,Job-seeking,19
+LRN-2554,Web Dev,Self-paced,Job-seeking,18
+LRN-2555,AI,Weekday,Employed,16
+LRN-2556,Web Dev,Self-paced,Employed,11
+LRN-2557,Web Dev,Weekend,Student,25
+LRN-2558,AI,Weekend,Student,6
+LRN-2559,AI,Weekend,Employed,9
+LRN-2560,Data Science,Weekend,Employed,30
+LRN-2561,AI,Weekend,,3
+LRN-2562,AI,Weekday,Job-seeking,3
+LRN-2563,Cloud,Self-paced,Employed,28
+LRN-2564,Data Science,Weekend,Employed,11
+LRN-2565,Data Science,Weekday,Student,16
+LRN-2566,AI,Weekend,Student,24
+LRN-2567,AI,Weekday,Student,7
+LRN-2568,Web Dev,Weekday,Student,3
+LRN-2569,AI,Self-paced,Job-seeking,5
+LRN-2570,Web Dev,Self-paced,Employed,10
+LRN-2571,Cloud,Weekend,Job-seeking,17
+LRN-2572,Web Dev,Weekend,Student,10
+LRN-2573,Data Science,Self-paced,Job-seeking,15
+LRN-2574,Web Dev,Self-paced,Student,30
+LRN-2575,Data Science,Self-paced,Student,28
+LRN-2576,Cloud,Self-paced,Employed,8
+LRN-2577,Data Science,Self-paced,Student,16
+LRN-2578,Web Dev,Self-paced,Student,28
+LRN-2579,Web Dev,Self-paced,,16
+LRN-2580,Web Dev,Weekend,Employed,20
+LRN-2581,Data Science,Self-paced,Employed,7
+LRN-2582,Web Dev,Self-paced,Job-seeking,12
+LRN-2583,Cloud,Weekend,Employed,13
+LRN-2584,Web Dev,Weekend,Employed,28
+LRN-2585,Cloud,Weekend,Student,10
+LRN-2586,Data Science,Self-paced,Student,21
+LRN-2587,Cloud,Weekday,Student,15
+LRN-2588,Cloud,Weekend,Employed,23
+LRN-2589,AI,Weekday,Student,7
+LRN-2590,Web Dev,Weekday,Employed,30
+LRN-2591,Cloud,Weekday,Employed,26
+LRN-2592,Web Dev,Weekday,Student,12
+LRN-2593,Web Dev,Self-paced,Employed,10
+LRN-2594,Cloud,Self-paced,Job-seeking,9
+LRN-2595,Data Science,Weekday,Job-seeking,28
+LRN-2596,Cloud,Weekday,Employed,24
+LRN-2597,Web Dev,Weekend,Student,15
+LRN-2598,Data Science,Self-paced,Student,3
+LRN-2599,Data Science,Self-paced,Job-seeking,22
+LRN-2600,Data Science,Self-paced,Job-seeking,8
+LRN-2601,Data Science,Weekday,Employed,11
+LRN-2602,Web Dev,Weekend,Student,29
+LRN-2603,Web Dev,Self-paced,Employed,20
+LRN-2604,Data Science,Weekend,Student,7
+LRN-2605,AI,Weekend,Employed,7
